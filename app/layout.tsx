@@ -38,6 +38,14 @@ const FONTS_HREF =
 export const metadata: Metadata = {
   title: "Take2 Demo",
   description: "Sri Lanka's best brands. One app. One checkout. A demo of the Take2 app and seller dashboard.",
+  // New file names (not app/icon.png etc.) so browsers that saved the old "tt" icon fetch the t2 one.
+  icons: {
+    icon: [
+      { url: "/t2-favicon.ico", sizes: "256x256", type: "image/x-icon" },
+      { url: "/t2-icon.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/t2-apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
 };
 
 export const viewport: Viewport = {
