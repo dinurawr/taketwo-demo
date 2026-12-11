@@ -269,25 +269,17 @@ export default function CustomerHome() {
           )}
         </AnimatePresence>
 
-        {/* ── "t2" mark, top-left, in white over the photo (other tab pages draw the
-            black version from the shared layout) ───────────── */}
-        <Image
-          src="/t2-mark.png"
-          alt="Take2"
-          width={30}
-          height={25}
-          className="absolute pointer-events-none select-none"
-          style={{ left: 20, top: 57, filter: "brightness(0) invert(1)" }}
-        />
-
-        {/* ── Wordmark centred top ───────────────────────────── */}
-        <div className="absolute left-0 right-0 flex justify-center pointer-events-none" style={{ top: 48 }}>
-          <p
-            className="text-white leading-none uppercase"
-            style={{ fontFamily: "var(--font-barlow)", fontWeight: 700, fontSize: 44, letterSpacing: "-0.03em" }}
-          >
-            take2
-          </p>
+        {/* ── take2 logo centred top, in white over the photo ─────────── */}
+        <div className="absolute left-0 right-0 flex justify-center pointer-events-none" style={{ top: 50 }}>
+          <Image
+            src="/take2-logo.png"
+            alt="Take2"
+            width={112}
+            height={42}
+            className="select-none"
+            style={{ filter: "brightness(0) invert(1)" }}
+            priority
+          />
         </div>
 
         {/* ── Tabs centred below wordmark ─────────────────── */}
