@@ -180,3 +180,27 @@ body {
   );
   animation: shimmer 1.4s linear infinite;
 }
+
+/* Order tracking (components/customer/OrderTracking.tsx): the route draws itself, the courier
+   rides out to where they are now, then keeps edging closer. */
+.t2-route { stroke-dasharray: 1; stroke-dashoffset: 1; animation: t2-draw 1.4s 0.2s ease-in-out forwards; }
+@keyframes t2-draw { to { stroke-dashoffset: 0; } }
+.t2-rider {
+  position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 50%;
+  background: #181916; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 0 4px #fff, 0 6px 14px rgba(24, 25, 22, 0.3);
+  offset-rotate: 0deg; offset-anchor: center; offset-distance: 0%;
+  animation: t2-ride 1.8s 0.3s ease-out forwards, t2-crawl 45s 2.1s linear forwards;
+}
+.t2-rider::before {
+  content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 3px solid #A3BA66;
+  animation: t2-pulse 1.8s 2.1s ease-out infinite; opacity: 0;
+}
+@keyframes t2-ride { to { offset-distance: 58%; } }
+@keyframes t2-crawl { from { offset-distance: 58%; } to { offset-distance: 82%; } }
+@keyframes t2-pulse { 0% { opacity: 0.9; transform: scale(1); } 100% { opacity: 0; transform: scale(1.8); } }
+@media (prefers-reduced-motion: reduce) {
+  .t2-route { stroke-dashoffset: 0; animation: none; }
+  .t2-rider { offset-distance: 62%; animation: none; }
+  .t2-rider::before { animation: none; }
+}

@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronLeft, Minus, Plus, Trash2, Check } from "lucide-react";
 import { getBrand } from "@/data/brands";
+import OrderTracking, { type PlacedOrder } from "@/components/customer/OrderTracking";
 
 // One checkout for the whole bag, whichever brands the pieces come from.
 // Take2 delivers everything together, so there is one delivery fee and one order.
@@ -13,7 +14,8 @@ const DELIVERY = 350;
 
 export default function CartPage() {
   const { items, removeItem, updateQuantity, totalPrice, clearCart } = useCart();
-  const [placed, setPlaced] = useState<{ id: string; count: number; total: number; brands: number } | null>(null);
+  const [placed, setPlaced] = useState<PlacedOrder | null>(null);
+  const [tracking, setTracking] = useState(false);
 
   const grouped: Record<string, typeof items> = {};
   for (const item of items) {
@@ -29,6 +31,9 @@ export default function CartPage() {
     clearCart();
   }
 
+  // Live tracking for the order just placed
+  if (placed && tracking) return <OrderTracking order={placed} onBack={() => setTracking(false)} />;
+
   // Order placed
   if (placed) {
     return (
@@ -42,9 +47,12 @@ export default function CartPage() {
           {placed.brands > 1 ? ` from ${placed.brands} brands` : ""}
         </p>
         <p className="text-sm text-[#6A6D68] mb-6">Paid LKR {placed.total.toLocaleString()}. Take2 delivers it all together.</p>
-        <Link href="/customer/orders" className="w-full max-w-[260px] py-3 bg-[#181916] text-white text-sm font-semibold rounded-full mb-3">
+        <button
+          onClick={() => setTracking(true)}
+          className="w-full max-w-[260px] py-3 bg-[#181916] text-white text-sm font-semibold rounded-full mb-3 cursor-pointer"
+        >
           Track your order
-        </Link>
+        </button>
         <Link href="/customer/shop" className="text-sm font-medium text-[#181916] underline decoration-[#A3BA66] decoration-2 underline-offset-4">
           Keep shopping
         </Link>
