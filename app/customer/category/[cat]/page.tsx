@@ -52,17 +52,17 @@ export default function CategoryPage() {
   return (
     <div className="flex flex-col bg-white min-h-full pb-20">
       {/* Header */}
-      <div className="flex items-center gap-3 px-5 pt-4 pb-4 border-b border-[#F0F0F0]">
+      <div className="flex items-center gap-3 px-5 pt-4 pb-4 border-b border-[#F1EEE4]">
         <Link href="/customer/home">
-          <ChevronLeft size={20} strokeWidth={1.5} className="text-[#111111]" />
+          <ChevronLeft size={20} strokeWidth={1.5} className="text-[#181916]" />
         </Link>
         <h1
-          className="text-sm font-bold text-[#111111] uppercase tracking-[0.15em]"
+          className="text-sm font-bold text-[#181916] uppercase tracking-[0.15em]"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
           {cat === "all" ? "Shop All" : label}
         </h1>
-        <span className="ml-auto text-xs text-[#999999] font-light">{filtered.length} items</span>
+        <span className="ml-auto text-xs text-[#777A75] font-light">{filtered.length} items</span>
       </div>
 
       {/* Product grid */}
@@ -73,15 +73,15 @@ export default function CategoryPage() {
       </div>
 
       {filtered.length === 0 && (
-        <div className="text-center py-16 text-[#999999] px-5">
-          <p className="font-medium text-[#111111]">No products in this category yet</p>
+        <div className="text-center py-16 text-[#777A75] px-5">
+          <p className="font-medium text-[#181916]">No products in this category yet</p>
         </div>
       )}
 
       {/* Sentinel + spinner */}
       <div ref={sentinelRef} className="flex justify-center py-6">
         {loading && (
-          <div className="w-6 h-6 rounded-full border-2 border-[#859365] border-t-transparent animate-spin" />
+          <div className="w-6 h-6 rounded-full border-2 border-[#778D3F] border-t-transparent animate-spin" />
         )}
       </div>
     </div>

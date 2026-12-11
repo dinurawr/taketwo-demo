@@ -20,7 +20,7 @@ export default function Splash() {
       {/* Full-bleed hero image */}
       <Image
         src={HERO}
-        alt="Take Two — Sri Lanka Fashion"
+        alt="Take2 — Sri Lanka Fashion"
         fill
         className="object-cover object-center"
         priority
@@ -36,7 +36,7 @@ export default function Splash() {
           className="text-white/70 text-[11px] uppercase tracking-[0.3em] font-bold mb-4"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
-          TAKE TWO
+          TAKE2
         </p>
 
         {/* Tagline */}

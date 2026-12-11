@@ -84,7 +84,7 @@ export function PhoneFrame({
     /* Outer centring shell */
     <div
       ref={containerRef}
-      className="flex items-center justify-center bg-[#E8E8E8] mt-12 md:mt-0 min-h-[calc(100svh-3rem)] md:min-h-[100svh]"
+      className="flex items-center justify-center bg-[#E6E3D9] mt-12 md:mt-0 min-h-[calc(100svh-3rem)] md:min-h-[100svh]"
     >
       {/*
         Scale wrapper: takes up exactly the scaled footprint so the flex
@@ -105,7 +105,7 @@ export function PhoneFrame({
           className={cn(
             "absolute top-0 left-0 origin-top-left",
             "w-[390px] h-[844px] bg-white rounded-[48px] shadow-2xl overflow-hidden",
-            "ring-8 ring-[#1A1A1A]",
+            "ring-8 ring-[#181916]",
             className
           )}
           style={{ transform: `scale(${scale})` }}
@@ -114,7 +114,7 @@ export function PhoneFrame({
           <div className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between px-8 pt-4 pb-2">
             <span className="text-[11px] font-semibold text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.6)]">9:41</span>
             {/* Dynamic island — absolutely centred */}
-            <div className="absolute left-1/2 -translate-x-1/2 w-24 h-5 bg-[#111111] rounded-full" />
+            <div className="absolute left-1/2 -translate-x-1/2 w-24 h-5 bg-[#181916] rounded-full" />
             <div className="flex items-center gap-1">
               <svg width="16" height="12" viewBox="0 0 16 12" fill="none">
                 <rect x="0" y="8" width="3" height="4" rx="0.5" fill="white" />
@@ -147,7 +147,7 @@ export function PhoneFrame({
           {nav}
 
           {/* Home indicator */}
-          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-[#111111]/20 rounded-full" />
+          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 w-32 h-1.5 bg-[#181916]/20 rounded-full" />
         </div>
       </div>
     </div>

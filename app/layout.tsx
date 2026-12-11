@@ -7,15 +7,16 @@ import { FollowsProvider } from "@/lib/follows-store";
 /**
  * Type system (CSS variables are defined in globals.css):
  *
- * Geist            → all functional UI: body, product cards, prices, buttons, nav labels
- * Nunito           → pill tabs + filter chips only (SF Pro Rounded equivalent)
- * Bodoni Moda      → editorial moments only: brand storefront hero, lookbook captions
- * Barlow Condensed → TAKETWO wordmark + impact uppercase display labels only
+ * DM Sans          → everything (Take2 brand font). Weights: 700 major headings,
+ *                    600 section headings and prices, 500 navigation and product
+ *                    names, 400 descriptions. The old --font-geist / --font-nunito /
+ *                    --font-bodoni / --font-barlow names all point at DM Sans.
  * Drop faces       → homepage drop titles only (data/drops.ts), one per brand:
  *                    Anton (Ember), Fraunces italic (Nilo), Bricolage Grotesque (Valley),
- *                    DM Serif Display italic (Halcyon), Space Grotesk (North Lane)
+ *                    DM Serif Display italic (Halcyon), Space Grotesk (North Lane).
+ *                    These are the partner brands' own looks, not Take2's.
  *
- * All nine families load from ONE Google Fonts stylesheet <link>, not next/font/google.
+ * All the families load from ONE Google Fonts stylesheet <link>, not next/font/google.
  * Next 15.5's next/font/google loader (webpack AND Turbopack) can't parse the new
  * fonts.gstatic.com/l/font?kit=… URLs Google now serves, so any build that has to
  * fetch fonts fresh (e.g. a Vercel build-cache miss) fails — it broke production
@@ -24,11 +25,8 @@ import { FollowsProvider } from "@/lib/follows-store";
  */
 const FONTS_HREF =
   "https://fonts.googleapis.com/css2" +
-  // UI
-  "?family=Geist:wght@300..900" +
-  "&family=Nunito:wght@500..700" +
-  "&family=Bodoni+Moda:ital,wght@0,400..900;1,400..900" +
-  "&family=Barlow+Condensed:wght@700;800;900" +
+  // UI: DM Sans only (Take2 brand font)
+  "?family=DM+Sans:opsz,wght@9..40,400..700" +
   // Drop display faces
   "&family=Anton" +
   "&family=Bricolage+Grotesque:wght@600;800" +
@@ -38,8 +36,8 @@ const FONTS_HREF =
   "&display=swap";
 
 export const metadata: Metadata = {
-  title: "Take Two — Vendor Demo",
-  description: "Sri Lanka's First Collaborative Fashion Platform — Vendor Demo",
+  title: "Take2 Demo",
+  description: "Sri Lanka's best brands. One app. One checkout. A demo of the Take2 app and seller dashboard.",
 };
 
 export const viewport: Viewport = {

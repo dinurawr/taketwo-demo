@@ -22,19 +22,19 @@ function OrderProgress({ status }: { status: string }) {
   const idx = stepIndexByStatus[status] ?? 0;
   if (idx < 0) return null;
   return (
-    <div className="mt-3 pt-3 border-t border-[#E8E8E8]">
-      <p className="text-xs font-bold text-[#111111] mb-2">Your order is confirmed!</p>
+    <div className="mt-3 pt-3 border-t border-[#E6E3D9]">
+      <p className="text-xs font-bold text-[#181916] mb-2">Your order is confirmed!</p>
       <div className="flex items-center gap-1">
         {PROGRESS_STEPS.map((_, i) => (
           <div
             key={i}
-            className={`h-1 flex-1 ${i <= idx ? "bg-[#4A89C2]" : "bg-[#E0E0E0]"}`}
+            className={`h-1 flex-1 ${i <= idx ? "bg-[#A3BA66]" : "bg-[#E6E3D9]"}`}
           />
         ))}
       </div>
       <div className="flex items-center gap-1.5 mt-2">
-        <Truck size={13} strokeWidth={1.8} className="text-[#4A89C2]" />
-        <span className="text-[11px] font-semibold text-[#111111]">{PROGRESS_STEPS[idx]}</span>
+        <Truck size={13} strokeWidth={1.8} className="text-[#778D3F]" />
+        <span className="text-[11px] font-semibold text-[#181916]">{PROGRESS_STEPS[idx]}</span>
       </div>
     </div>
   );
@@ -49,12 +49,12 @@ const statusLabel: Record<string, string> = {
   cancelled: "Cancelled",
 };
 const statusColor: Record<string, string> = {
-  new: "bg-blue-100 text-[#4A89C2]",
-  shipping: "bg-[#F0F3EC] text-[#859365]",
-  returning: "bg-orange-100 text-[#ED832B]",
+  new: "bg-[#F1EEE4] text-[#181916]",
+  shipping: "bg-[#F1EEE4] text-[#778D3F]",
+  returning: "bg-[#F1EEE4] text-[#181916]",
   pending_verdict: "bg-yellow-100 text-yellow-700",
-  completed: "bg-[#F0F3EC] text-[#859365]",
-  cancelled: "bg-gray-100 text-gray-500",
+  completed: "bg-[#F1EEE4] text-[#778D3F]",
+  cancelled: "bg-[#F1EEE4] text-[#6A6D68]",
 };
 
 export default function OrdersPage() {
@@ -63,8 +63,8 @@ export default function OrdersPage() {
   return (
     <div className="flex flex-col bg-white">
       <div className="px-5 pt-2 pb-4">
-        <h1 className="text-2xl font-bold text-[#111111]">My Orders</h1>
-        <p className="text-sm text-[#666666] mt-0.5">{myOrders.length} orders</p>
+        <h1 className="text-2xl font-bold text-[#181916]">My Orders</h1>
+        <p className="text-sm text-[#6A6D68] mt-0.5">{myOrders.length} orders</p>
       </div>
 
       <div className="px-5 space-y-3">
@@ -72,9 +72,9 @@ export default function OrdersPage() {
           const firstItem = order.items[0];
           const brand = getBrand(firstItem.brand);
           return (
-            <div key={order.id} className="bg-[#F8F8F6] rounded-2xl p-4 border border-[#F0F0F0]">
+            <div key={order.id} className="bg-[#F1EEE4] rounded-2xl p-4 border border-[#F1EEE4]">
               <div className="flex items-start gap-3">
-                <div className="w-14 h-14 rounded-xl overflow-hidden bg-[#F0F3EC] shrink-0">
+                <div className="w-14 h-14 rounded-xl overflow-hidden bg-[#F1EEE4] shrink-0">
                   <Image
                     src={firstItem.image}
                     alt={firstItem.productName}
@@ -85,7 +85,7 @@ export default function OrdersPage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center justify-between mb-1">
-                    <p className="text-[10px] text-[#859365] font-bold uppercase tracking-wide">
+                    <p className="text-[10px] text-[#778D3F] font-bold uppercase tracking-wide">
                       {brand?.name}
                     </p>
                     <span
@@ -96,15 +96,15 @@ export default function OrdersPage() {
                       {statusLabel[order.status]}
                     </span>
                   </div>
-                  <p className="text-sm font-semibold text-[#111111] line-clamp-1">
+                  <p className="text-sm font-semibold text-[#181916] line-clamp-1">
                     {firstItem.productName}
                     {order.items.length > 1 && ` +${order.items.length - 1} more`}
                   </p>
-                  <p className="text-xs text-[#666666] mt-0.5">
-                    {order.id} · <span className="text-[#4A89C2] font-semibold">LKR {order.total.toLocaleString()}</span>
+                  <p className="text-xs text-[#6A6D68] mt-0.5">
+                    {order.id} · <span className="text-[#181916] font-semibold">LKR {order.total.toLocaleString()}</span>
                   </p>
                   {order.trackingNumber && (
-                    <p className="text-[10px] text-[#999999] mt-0.5">
+                    <p className="text-[10px] text-[#777A75] mt-0.5">
                       Tracking: {order.trackingNumber}
                     </p>
                   )}
@@ -115,7 +115,7 @@ export default function OrdersPage() {
 
               {order.status === "completed" && (
                 <button
-                  className="mt-3 w-full py-2 rounded-full border-2 border-[#E8E8E8] text-xs font-semibold text-[#666666] hover:border-[#ED832B] hover:text-[#ED832B] transition-colors"
+                  className="mt-3 w-full py-2 rounded-full border-2 border-[#E6E3D9] text-xs font-semibold text-[#6A6D68] hover:border-[#181916] hover:text-[#181916] transition-colors"
                   onClick={() => alert("Demo: Return request submitted")}
                 >
                   Request Return

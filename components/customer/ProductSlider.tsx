@@ -33,14 +33,14 @@ export function ProductSlider({ title, products, ctaHref = "/customer/shop" }: P
       {/* Header */}
       <div className="flex items-center justify-between px-4 pt-6 pb-3">
         <h2
-          className="text-[15px] font-bold text-[#111111]"
+          className="text-[15px] font-bold text-[#181916]"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
           {title}
         </h2>
         <Link
           href={ctaHref}
-          className="flex items-center gap-0.5 border border-[#111111] px-3 py-1.5 text-[11px] font-bold tracking-[0.12em] uppercase text-[#111111] active:opacity-70 transition-opacity"
+          className="flex items-center gap-0.5 border border-[#181916] px-3 py-1.5 text-[11px] font-bold tracking-[0.12em] uppercase text-[#181916] active:opacity-70 transition-opacity"
           style={{ fontFamily: "var(--font-barlow)", touchAction: "manipulation" }}
         >
           Shop now
@@ -64,7 +64,7 @@ export function ProductSlider({ title, products, ctaHref = "/customer/shop" }: P
           >
             {/* Image */}
             <div
-              className="relative bg-[#F5F5F3] overflow-hidden mb-2"
+              className="relative bg-[#F1EEE4] overflow-hidden mb-2"
               style={{ width: 136, height: 170 }}
             >
               <Image
@@ -77,13 +77,13 @@ export function ProductSlider({ title, products, ctaHref = "/customer/shop" }: P
             </div>
 
             {/* Info */}
-            <p className="text-[10px] font-semibold text-[#AAAAAA] uppercase tracking-wide mb-0.5">
+            <p className="text-[10px] font-semibold text-[#777A75] uppercase tracking-wide mb-0.5">
               {product.brand.replace("-", " ")}
             </p>
-            <p className="text-[12px] font-semibold text-[#111111] leading-tight line-clamp-2">
+            <p className="text-[12px] font-semibold text-[#181916] leading-tight line-clamp-2">
               {getShortName(product)}
             </p>
-            <p className="text-[13px] font-bold text-[#111111] mt-1">
+            <p className="text-[13px] font-bold text-[#181916] mt-1">
               LKR {product.price.toLocaleString()}
             </p>
           </Link>
@@ -98,8 +98,8 @@ export function ProductSlider({ title, products, ctaHref = "/customer/shop" }: P
               key={i}
               className={`rounded-full transition-all duration-200 ${
                 i === activeIndex
-                  ? "bg-[#111111] w-4 h-1.5"
-                  : "bg-[#CCCCCC] w-1.5 h-1.5"
+                  ? "bg-[#181916] w-4 h-1.5"
+                  : "bg-[#D6D2C4] w-1.5 h-1.5"
               }`}
             />
           ))}

@@ -105,8 +105,8 @@ export function EndlessFeed({ query, filters, sort = "default" }: { query: strin
 
       {renderedList.length === 0 ? (
         <div className="flex flex-col items-center justify-center py-16 text-center px-4">
-          <p className="text-base font-bold text-[#111111] mb-2">Nothing found.</p>
-          <p className="text-sm text-[#999999] font-light">
+          <p className="text-base font-bold text-[#181916] mb-2">Nothing found.</p>
+          <p className="text-sm text-[#777A75] font-light">
             {filters && hasActiveFilters(filters)
               ? "Try adjusting your filters."
               : "Try a different search."}
@@ -124,15 +124,15 @@ export function EndlessFeed({ query, filters, sort = "default" }: { query: strin
           {sort === "default" ? (
             cycles < MAX_CYCLES ? (
               <div ref={sentinelRef} className="h-12 flex items-center justify-center mt-4">
-                <div className="w-5 h-5 rounded-full border-2 border-[#111111]/20 border-t-[#111111] animate-spin" />
+                <div className="w-5 h-5 rounded-full border-2 border-[#181916]/20 border-t-[#181916] animate-spin" />
               </div>
             ) : (
-              <p className="text-[10px] uppercase tracking-widest text-[#CCCCCC] text-center mt-6">
+              <p className="text-[10px] uppercase tracking-widest text-[#D6D2C4] text-center mt-6">
                 You&apos;ve reached the end
               </p>
             )
           ) : (
-            <p className="text-[10px] uppercase tracking-widest text-[#CCCCCC] text-center mt-6">
+            <p className="text-[10px] uppercase tracking-widest text-[#D6D2C4] text-center mt-6">
               {renderedList.length} result{renderedList.length !== 1 ? "s" : ""}
             </p>
           )}

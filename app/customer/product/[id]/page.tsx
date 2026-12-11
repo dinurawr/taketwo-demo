@@ -19,14 +19,14 @@ import { ProductDetailSkeleton } from "@/components/customer/ProductDetailSkelet
 function Accordion({ title, children }: { title: string; children: React.ReactNode }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="border-t border-[#E8E8E8]">
+    <div className="border-t border-[#E6E3D9]">
       <button
         onClick={() => setOpen((v) => !v)}
         className="w-full flex items-center justify-between py-4 text-left cursor-pointer min-h-[44px]"
         style={{ touchAction: "manipulation" }}
       >
         <span
-          className="text-[11px] font-bold tracking-[0.18em] text-[#111111] uppercase"
+          className="text-[11px] font-bold tracking-[0.18em] text-[#181916] uppercase"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
           {title}
@@ -34,11 +34,11 @@ function Accordion({ title, children }: { title: string; children: React.ReactNo
         <ChevronDown
           size={16}
           strokeWidth={1.5}
-          className={`text-[#999999] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`text-[#777A75] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
       {open && (
-        <div className="pb-4 text-sm text-[#666666] leading-relaxed font-light">
+        <div className="pb-4 text-sm text-[#6A6D68] leading-relaxed font-light">
           {children}
         </div>
       )}
@@ -76,7 +76,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
   if (!product || !brand) {
     return (
       <div className="flex items-center justify-center h-64">
-        <p className="text-[#666666]">Product not found</p>
+        <p className="text-[#6A6D68]">Product not found</p>
       </div>
     );
   }
@@ -129,7 +129,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
       </AnimatePresence>
 
       {/* ── Horizontal image slider — swipe left/right to switch views ── */}
-      <div className="relative bg-[#F0F3EC]" style={{ height: 440 }}>
+      <div className="relative bg-[#F1EEE4]" style={{ height: 440 }}>
         <div className="flex h-full overflow-x-auto snap-x snap-mandatory phone-scroll">
           {product.images.map((img, i) => (
             <div key={i} className="snap-start relative shrink-0 w-full h-full">
@@ -153,7 +153,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
           style={{ touchAction: "manipulation" }}
           aria-label="Go back"
         >
-          <ChevronLeft size={18} className="text-[#111111]" />
+          <ChevronLeft size={18} className="text-[#181916]" />
         </button>
 
         {/* Favourite button — min 44px touch target; top-14 clears the status bar */}
@@ -164,7 +164,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
         >
           <Heart
             size={16}
-            className={fav ? "fill-[#ED832B] text-[#ED832B]" : "text-[#666666]"}
+            className={fav ? "fill-[#181916] text-[#181916]" : "text-[#6A6D68]"}
             strokeWidth={fav ? 0 : 1.5}
           />
         </button>
@@ -175,7 +175,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
             {product.images.map((_, i) => (
               <div
                 key={i}
-                className={`h-1.5 rounded-full ${i === 0 ? "bg-[#111111] w-4" : "bg-black/20 w-1.5"}`}
+                className={`h-1.5 rounded-full ${i === 0 ? "bg-[#181916] w-4" : "bg-black/20 w-1.5"}`}
               />
             ))}
           </div>
@@ -188,14 +188,14 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
         <div className="mb-3">
           <Link
             href={`/customer/brand/${brand.id}`}
-            className="inline-block text-[10px] text-[#AAAAAA] font-semibold uppercase tracking-widest mb-1 active:opacity-70 transition-opacity"
+            className="inline-block text-[10px] text-[#777A75] font-semibold uppercase tracking-widest mb-1 active:opacity-70 transition-opacity"
             style={{ touchAction: "manipulation" }}
           >
             {brand.name}
           </Link>
           <div className="flex items-baseline justify-between gap-2">
-            <h1 className="text-xl font-bold text-[#111111] leading-tight">{shortName}</h1>
-            <p className="text-lg font-bold text-[#111111] shrink-0">
+            <h1 className="text-xl font-bold text-[#181916] leading-tight">{shortName}</h1>
+            <p className="text-lg font-bold text-[#181916] shrink-0">
               LKR {product.price.toLocaleString()}
             </p>
           </div>
@@ -210,7 +210,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
               {stockCount} left in stock
             </p>
           ) : (
-            <p className="mt-1.5 text-[11px] text-[#6B6B68]">
+            <p className="mt-1.5 text-[11px] text-[#6A6D68]">
               {stockCount} in stock
             </p>
           )}
@@ -229,21 +229,21 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                 size={12}
                 className={
                   s <= Math.round(product.rating)
-                    ? "fill-[#ED832B] text-[#ED832B]"
-                    : "text-[#ED832B]"
+                    ? "fill-[#181916] text-[#181916]"
+                    : "text-[#181916]"
                 }
                 strokeWidth={s <= Math.round(product.rating) ? 0 : 1.5}
               />
             ))}
           </div>
-          <span className="text-xs text-[#4A89C2] underline underline-offset-2">
+          <span className="text-xs text-[#181916] underline underline-offset-2">
             {product.rating} ({product.reviewCount} reviews)
           </span>
         </button>
 
         {/* Sizes — square buttons */}
         <div className="mb-5">
-          <p className="text-[10px] font-bold text-[#111111] uppercase tracking-widest mb-3"
+          <p className="text-[10px] font-bold text-[#181916] uppercase tracking-widest mb-3"
             style={{ fontFamily: "var(--font-barlow)" }}>
             Size
           </p>
@@ -254,8 +254,8 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                 onClick={() => setSelectedSize(size)}
                 className={`w-12 h-12 text-sm font-semibold transition-all border cursor-pointer ${
                   selectedSize === size
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#111111] border-[#E8E8E8]"
+                    ? "bg-[#181916] text-white border-[#181916]"
+                    : "bg-white text-[#181916] border-[#E6E3D9]"
                 }`}
                 style={{ touchAction: "manipulation" }}
               >
@@ -267,7 +267,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
 
         {/* Colors */}
         <div className="mb-6">
-          <p className="text-[10px] font-bold text-[#111111] uppercase tracking-widest mb-3"
+          <p className="text-[10px] font-bold text-[#181916] uppercase tracking-widest mb-3"
             style={{ fontFamily: "var(--font-barlow)" }}>
             Colour
           </p>
@@ -277,7 +277,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                 key={color.name}
                 onClick={() => setSelectedColor(i)}
                 className={`w-11 h-11 rounded-full border-2 transition-all cursor-pointer ${
-                  selectedColor === i ? "border-[#111111] scale-110" : "border-transparent"
+                  selectedColor === i ? "border-[#181916] scale-110" : "border-transparent"
                 }`}
                 style={{ backgroundColor: color.hex, touchAction: "manipulation" }}
                 aria-label={color.name}
@@ -288,22 +288,22 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
 
         {/* Quantity ticker */}
         <div className="mb-6">
-          <p className="text-[10px] font-bold text-[#111111] uppercase tracking-widest mb-3"
+          <p className="text-[10px] font-bold text-[#181916] uppercase tracking-widest mb-3"
             style={{ fontFamily: "var(--font-barlow)" }}>
             Quantity
           </p>
-          <div className="flex items-center border border-[#E8E8E8] w-fit">
+          <div className="flex items-center border border-[#E6E3D9] w-fit">
             <button
               onClick={() => setQty((q) => Math.max(1, q - 1))}
               disabled={qty <= 1}
-              className="w-12 h-12 flex items-center justify-center cursor-pointer text-[#111111] disabled:text-[#CCCCCC] disabled:cursor-not-allowed active:bg-[#F5F5F5] transition-colors"
+              className="w-12 h-12 flex items-center justify-center cursor-pointer text-[#181916] disabled:text-[#D6D2C4] disabled:cursor-not-allowed active:bg-[#F1EEE4] transition-colors"
               aria-label="Decrease quantity"
               style={{ touchAction: "manipulation" }}
             >
               <Minus size={16} strokeWidth={2} />
             </button>
             <span
-              className="w-12 h-12 flex items-center justify-center text-base font-bold text-[#111111] border-x border-[#E8E8E8] tabular-nums"
+              className="w-12 h-12 flex items-center justify-center text-base font-bold text-[#181916] border-x border-[#E6E3D9] tabular-nums"
               style={{ fontFamily: "var(--font-barlow)" }}
             >
               {qty}
@@ -311,7 +311,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
             <button
               onClick={() => setQty((q) => Math.min(99, q + 1))}
               disabled={qty >= 99}
-              className="w-12 h-12 flex items-center justify-center cursor-pointer text-[#111111] disabled:text-[#CCCCCC] disabled:cursor-not-allowed active:bg-[#F5F5F5] transition-colors"
+              className="w-12 h-12 flex items-center justify-center cursor-pointer text-[#181916] disabled:text-[#D6D2C4] disabled:cursor-not-allowed active:bg-[#F1EEE4] transition-colors"
               aria-label="Increase quantity"
               style={{ touchAction: "manipulation" }}
             >
@@ -326,31 +326,31 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
             <p className="mb-3">{product.description}</p>
             <div className="space-y-1.5 text-[13px]">
               <div className="flex gap-2">
-                <span className="text-[#999999] w-24 shrink-0">Fabric</span>
-                <span className="text-[#555555]">100% premium cotton blend · Machine wash cold</span>
+                <span className="text-[#777A75] w-24 shrink-0">Fabric</span>
+                <span className="text-[#6A6D68]">100% premium cotton blend · Machine wash cold</span>
               </div>
               <div className="flex gap-2">
-                <span className="text-[#999999] w-24 shrink-0">Made in</span>
-                <span className="text-[#555555]">Sri Lanka</span>
+                <span className="text-[#777A75] w-24 shrink-0">Made in</span>
+                <span className="text-[#6A6D68]">Sri Lanka</span>
               </div>
               <div className="flex gap-2">
-                <span className="text-[#999999] w-24 shrink-0">Model</span>
-                <span className="text-[#555555]">175 cm / 5&apos;9&quot;, wearing size {product.sizes[1] ?? product.sizes[0]}</span>
+                <span className="text-[#777A75] w-24 shrink-0">Model</span>
+                <span className="text-[#6A6D68]">175 cm / 5&apos;9&quot;, wearing size {product.sizes[1] ?? product.sizes[0]}</span>
               </div>
               <div className="flex gap-2">
-                <span className="text-[#999999] w-24 shrink-0">Fit</span>
-                <span className="text-[#555555]">True to size · Relaxed, everyday cut</span>
+                <span className="text-[#777A75] w-24 shrink-0">Fit</span>
+                <span className="text-[#6A6D68]">True to size · Relaxed, everyday cut</span>
               </div>
             </div>
           </Accordion>
 
           <Accordion title="Size Guide">
             <p>We recommend sizing up if you are between sizes. Our model is wearing size M.</p>
-            <div className="mt-3 text-[11px] text-[#999999] space-y-1">
-              <div className="flex justify-between border-b border-[#F0F0F0] pb-1"><span>XS</span><span>UK 6–8 · US 2–4</span></div>
-              <div className="flex justify-between border-b border-[#F0F0F0] pb-1"><span>S</span><span>UK 8–10 · US 4–6</span></div>
-              <div className="flex justify-between border-b border-[#F0F0F0] pb-1"><span>M</span><span>UK 10–12 · US 6–8</span></div>
-              <div className="flex justify-between border-b border-[#F0F0F0] pb-1"><span>L</span><span>UK 12–14 · US 8–10</span></div>
+            <div className="mt-3 text-[11px] text-[#777A75] space-y-1">
+              <div className="flex justify-between border-b border-[#F1EEE4] pb-1"><span>XS</span><span>UK 6–8 · US 2–4</span></div>
+              <div className="flex justify-between border-b border-[#F1EEE4] pb-1"><span>S</span><span>UK 8–10 · US 4–6</span></div>
+              <div className="flex justify-between border-b border-[#F1EEE4] pb-1"><span>M</span><span>UK 10–12 · US 6–8</span></div>
+              <div className="flex justify-between border-b border-[#F1EEE4] pb-1"><span>L</span><span>UK 12–14 · US 8–10</span></div>
               <div className="flex justify-between"><span>XL</span><span>UK 14–16 · US 10–12</span></div>
             </div>
           </Accordion>
@@ -358,38 +358,38 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
           <Accordion title="Delivery">
             <p>Standard delivery: 3–5 working days · LKR 350</p>
             <p className="mt-1">Express delivery: 1–2 working days · LKR 750</p>
-            <p className="mt-1 text-[#999999]">Free standard delivery on orders over LKR 5,000.</p>
+            <p className="mt-1 text-[#777A75]">Free standard delivery on orders over LKR 5,000.</p>
           </Accordion>
 
           <Accordion title="Returns">
             <p>Free returns within 14 days of delivery. Item must be unworn with original tags attached.</p>
-            <p className="mt-1 text-[#999999]">Items marked Final Sale cannot be returned.</p>
+            <p className="mt-1 text-[#777A75]">Items marked Final Sale cannot be returned.</p>
           </Accordion>
 
           {/* Close border */}
-          <div className="border-t border-[#E8E8E8]" />
+          <div className="border-t border-[#E6E3D9]" />
         </div>
 
         {/* ── Reviews ───────────────────────────────────────── */}
         {reviews.length > 0 && (
           <div className="mb-6" ref={reviewsRef}>
             <p
-              className="text-[11px] font-bold text-[#111111] uppercase tracking-[0.18em] mb-4"
+              className="text-[11px] font-bold text-[#181916] uppercase tracking-[0.18em] mb-4"
               style={{ fontFamily: "var(--font-barlow)" }}
             >
               Reviews
             </p>
             <div className="space-y-3">
               {reviews.slice(0, 3).map((r) => (
-                <div key={r.id} className="bg-[#F8F8F6] p-3">
+                <div key={r.id} className="bg-[#F1EEE4] p-3">
                   <div className="flex items-center justify-between mb-1">
                     <div className="flex items-center gap-2">
-                      <div className="w-6 h-6 rounded-full bg-[#111111] flex items-center justify-center text-white text-[9px] font-bold">
+                      <div className="w-6 h-6 rounded-full bg-[#181916] flex items-center justify-center text-white text-[9px] font-bold">
                         {r.authorName[0]}
                       </div>
-                      <span className="text-xs font-semibold text-[#111111]">{r.authorName}</span>
+                      <span className="text-xs font-semibold text-[#181916]">{r.authorName}</span>
                       {r.authorHeight && (
-                        <span className="text-[10px] text-[#666666]">{r.authorHeight}</span>
+                        <span className="text-[10px] text-[#6A6D68]">{r.authorHeight}</span>
                       )}
                     </div>
                     <div className="flex items-center gap-0.5">
@@ -397,20 +397,20 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
                         <Star
                           key={s}
                           size={9}
-                          className={s <= r.rating ? "fill-[#ED832B] text-[#ED832B]" : "text-[#E8E8E8]"}
+                          className={s <= r.rating ? "fill-[#181916] text-[#181916]" : "text-[#E6E3D9]"}
                           strokeWidth={0}
                         />
                       ))}
                     </div>
                   </div>
-                  <p className="text-xs text-[#666666] leading-relaxed font-light">{r.comment}</p>
+                  <p className="text-xs text-[#6A6D68] leading-relaxed font-light">{r.comment}</p>
                   <span
                     className={`mt-1.5 inline-block text-[10px] px-2 py-0.5 font-semibold ${
                       r.fitFeedback === "True to Size"
-                        ? "bg-green-100 text-green-700"
+                        ? "bg-[#EEF2E1] text-[#778D3F]"
                         : r.fitFeedback === "Runs Small"
-                        ? "bg-orange-100 text-orange-700"
-                        : "bg-blue-100 text-blue-700"
+                        ? "bg-[#F1EEE4] text-[#181916]"
+                        : "bg-[#F1EEE4] text-[#181916]"
                     }`}
                   >
                     {r.fitFeedback}
@@ -425,7 +425,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
         {related.length > 0 && (
           <div className="mb-6">
             <p
-              className="text-[11px] font-bold text-[#111111] uppercase tracking-[0.18em] mb-4"
+              className="text-[11px] font-bold text-[#181916] uppercase tracking-[0.18em] mb-4"
               style={{ fontFamily: "var(--font-barlow)" }}
             >
               You May Also Like
@@ -450,7 +450,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ id: st
         <button
           onClick={handleAddToCart}
           className={`pointer-events-auto w-full py-4 shadow-[0_10px_30px_rgba(0,0,0,0.22)] text-sm font-bold tracking-[0.2em] uppercase transition-all cursor-pointer ${
-            added ? "bg-[#4A7C59] text-white" : "bg-[#111111] text-white"
+            added ? "bg-[#4A7C59] text-white" : "bg-[#181916] text-white"
           }`}
           style={{ fontFamily: "var(--font-barlow)", touchAction: "manipulation" }}
         >

@@ -31,7 +31,7 @@ function OptionRow({
   return (
     <button
       onClick={onToggle}
-      className="flex items-center w-full px-5 py-4 border-b border-[#F0F0F0] text-left cursor-pointer active:bg-[#F7F7F7] transition-colors"
+      className="flex items-center w-full px-5 py-4 border-b border-[#F1EEE4] text-left cursor-pointer active:bg-[#F1EEE4] transition-colors"
       style={{ touchAction: "manipulation" }}
     >
       {/* Colour dot */}
@@ -167,7 +167,7 @@ export function FilterDropdown({
                     className="flex flex-col h-full"
                   >
                     {/* Header */}
-                    <div className="flex items-center justify-center px-5 py-4 border-b border-[#F0F0F0] relative">
+                    <div className="flex items-center justify-center px-5 py-4 border-b border-[#F1EEE4] relative">
                       <p
                         className="text-[12px] font-bold uppercase tracking-[0.18em] text-[#111]"
                         style={{ fontFamily: "var(--font-barlow)" }}
@@ -189,7 +189,7 @@ export function FilterDropdown({
                         <button
                           key={row.id}
                           onClick={() => setSubPanel(row.id)}
-                          className="flex items-center w-full px-5 py-5 border-b border-[#F0F0F0] cursor-pointer active:bg-[#F7F7F7] transition-colors"
+                          className="flex items-center w-full px-5 py-5 border-b border-[#F1EEE4] cursor-pointer active:bg-[#F1EEE4] transition-colors"
                           style={{ touchAction: "manipulation" }}
                         >
                           <span className="flex-1 text-[14px] text-[#111] font-light text-left">
@@ -212,7 +212,7 @@ export function FilterDropdown({
                     className="flex flex-col h-full"
                   >
                     {/* Sub-panel header */}
-                    <div className="flex items-center px-5 py-4 border-b border-[#F0F0F0] relative">
+                    <div className="flex items-center px-5 py-4 border-b border-[#F1EEE4] relative">
                       <button
                         onClick={handleBack}
                         className="w-8 h-8 flex items-center justify-center cursor-pointer"
@@ -303,17 +303,17 @@ export function FilterDropdown({
             </div>
 
             {/* Bottom bar */}
-            <div className="flex items-center gap-3 px-4 py-3 border-t border-[#F0F0F0]">
+            <div className="flex items-center gap-3 px-4 py-3 border-t border-[#F1EEE4]">
               <button
                 onClick={clearAll}
-                className="flex-1 py-3 border border-[#111]/20 text-[12px] font-bold uppercase tracking-[0.12em] text-[#111] cursor-pointer active:bg-[#F5F5F5] transition-colors"
+                className="flex-1 py-3 border border-[#111]/20 text-[12px] font-bold uppercase tracking-[0.12em] text-[#111] cursor-pointer active:bg-[#F1EEE4] transition-colors"
                 style={{ touchAction: "manipulation", fontFamily: "var(--font-barlow)" }}
               >
                 Clear All
               </button>
               <button
                 onClick={handleClose}
-                className="flex-1 py-3 bg-[#111111] text-[12px] font-bold uppercase tracking-[0.12em] text-white cursor-pointer active:opacity-80 transition-opacity"
+                className="flex-1 py-3 bg-[#181916] text-[12px] font-bold uppercase tracking-[0.12em] text-white cursor-pointer active:opacity-80 transition-opacity"
                 style={{ touchAction: "manipulation", fontFamily: "var(--font-barlow)" }}
               >
                 View {matchCount} Item{matchCount !== 1 ? "s" : ""}

@@ -6,7 +6,7 @@
  * size row, and CTA. Shimmer is a subtle 1.4s diagonal sweep (see globals.css).
  */
 export function ProductDetailSkeleton({ brandColor }: { brandColor?: string }) {
-  const baseBlock = "shimmer bg-[#EFEFEF]";
+  const baseBlock = "shimmer bg-[#F1EEE4]";
 
   return (
     <div className="absolute inset-0 bg-white z-30 overflow-hidden">
@@ -16,7 +16,7 @@ export function ProductDetailSkeleton({ brandColor }: { brandColor?: string }) {
         style={{
           aspectRatio: "3 / 4",
           backgroundColor: brandColor
-            ? `color-mix(in oklab, ${brandColor} 6%, #EFEFEF)`
+            ? `color-mix(in oklab, ${brandColor} 6%, #F1EEE4)`
             : undefined,
         }}
       />

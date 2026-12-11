@@ -100,14 +100,14 @@ export function SriLankaMap({ data }: Props) {
         {PROVINCES.map(({ name, points, lx, ly }) => {
           const orders = getOrders(name);
           const intensity = maxOrders > 0 ? orders / maxOrders : 0;
-          // Base fill: #859365 (green) at varying opacity
+          // Base fill: #778D3F (green) at varying opacity
           const opacity = 0.15 + intensity * 0.75;
 
           return (
             <g key={name}>
               <polygon
                 points={points}
-                fill="#859365"
+                fill="#778D3F"
                 fillOpacity={opacity}
                 stroke="#ffffff"
                 strokeWidth="1.5"
@@ -122,7 +122,7 @@ export function SriLankaMap({ data }: Props) {
                   y={ly}
                   textAnchor="middle"
                   fontSize="7"
-                  fill={intensity > 0.5 ? "#ffffff" : "#555555"}
+                  fill={intensity > 0.5 ? "#ffffff" : "#6A6D68"}
                   fontWeight="600"
                   pointerEvents="none"
                 >
@@ -136,7 +136,7 @@ export function SriLankaMap({ data }: Props) {
 
       {/* Tooltip */}
       {tooltip && (
-        <div className="absolute top-2 right-2 bg-[#111111] text-white text-[10px] font-semibold px-2.5 py-1.5 rounded-lg shadow-lg pointer-events-none">
+        <div className="absolute top-2 right-2 bg-[#181916] text-white text-[10px] font-semibold px-2.5 py-1.5 rounded-lg shadow-lg pointer-events-none">
           <p className="text-white/60 font-normal">{tooltip.name}</p>
           <p>{tooltip.orders} orders</p>
         </div>
@@ -149,11 +149,11 @@ export function SriLankaMap({ data }: Props) {
             <div
               key={op}
               className="w-4 h-2.5"
-              style={{ backgroundColor: "#859365", opacity: op }}
+              style={{ backgroundColor: "#778D3F", opacity: op }}
             />
           ))}
         </div>
-        <div className="flex justify-between text-[9px] text-[#999999] gap-6">
+        <div className="flex justify-between text-[9px] text-[#777A75] gap-6">
           <span>Low</span>
           <span>High</span>
         </div>

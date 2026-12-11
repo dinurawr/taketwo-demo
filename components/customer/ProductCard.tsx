@@ -16,13 +16,13 @@ export function ProductCard({ product }: { product: Product }) {
 
   return (
     <motion.div
-      className="relative bg-white overflow-hidden border border-[#E5E5E5]"
+      className="relative bg-white overflow-hidden border border-[#E6E3D9]"
       whileTap={{ scale: 0.97, opacity: 0.85 }}
       transition={{ duration: 0.15 }}
     >
       <Link href={`/customer/product/${product.id}`}>
         {/* Image area — light-grey background */}
-        <div className="aspect-[3/4] relative bg-[#F5F5F3] overflow-hidden">
+        <div className="aspect-[3/4] relative bg-[#F1EEE4] overflow-hidden">
           <Image
             src={product.image}
             alt={product.name}
@@ -45,8 +45,8 @@ export function ProductCard({ product }: { product: Product }) {
           strokeWidth={fav ? 0 : 1.8}
           className={
             fav
-              ? "fill-[#ED832B] text-[#ED832B] drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]"
-              : "text-[#111111] drop-shadow-[0_1px_2px_rgba(0,0,0,0.20)]"
+              ? "fill-[#181916] text-[#181916] drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]"
+              : "text-[#181916] drop-shadow-[0_1px_2px_rgba(0,0,0,0.20)]"
           }
         />
       </button>
@@ -55,18 +55,18 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="px-2.5 pt-2 pb-2.5">
         {/* Brand label — links to brand storefront */}
         <Link href={`/customer/brand/${brand?.id}`} className="block">
-          <p className="text-[10px] text-[#AAAAAA] font-semibold uppercase tracking-wide hover:underline">
+          <p className="text-[10px] text-[#777A75] font-semibold uppercase tracking-wide hover:underline">
             {brand?.name}
           </p>
         </Link>
 
         <Link href={`/customer/product/${product.id}`}>
-          <p className="text-xs font-semibold text-[#111111] leading-tight mt-0.5 line-clamp-2">
+          <p className="text-xs font-semibold text-[#181916] leading-tight mt-0.5 line-clamp-2">
             {getShortName(product)}
           </p>
         </Link>
 
-        <p className="text-sm font-bold text-[#111111] mt-1">
+        <p className="text-sm font-bold text-[#181916] mt-1">
           LKR {product.price.toLocaleString()}
         </p>
 
@@ -82,7 +82,7 @@ export function ProductCard({ product }: { product: Product }) {
               />
             ))}
             {product.colors.length > 4 && (
-              <span className="text-[10px] text-[#999999]">
+              <span className="text-[10px] text-[#777A75]">
                 +{product.colors.length - 4}
               </span>
             )}

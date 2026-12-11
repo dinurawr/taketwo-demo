@@ -25,8 +25,8 @@ export function BrandChips({
         aria-pressed={directoryActive}
         className={`${chip} cursor-pointer ${
           directoryActive
-            ? "bg-[#111111] text-white border-[#111111]"
-            : "bg-white text-[#111111] border-[#111111]"
+            ? "bg-[#181916] text-white border-[#181916]"
+            : "bg-white text-[#181916] border-[#181916]"
         }`}
         style={{ touchAction: "manipulation" }}
       >
@@ -37,7 +37,7 @@ export function BrandChips({
         <Link
           key={b.id}
           href={`/customer/brand/${b.id}`}
-          className={`${chip} bg-white text-[#111111] border-[#111111] active:bg-[#111111] active:text-white`}
+          className={`${chip} bg-white text-[#181916] border-[#181916] active:bg-[#181916] active:text-white`}
           style={{ touchAction: "manipulation" }}
         >
           {b.name}

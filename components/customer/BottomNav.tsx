@@ -32,17 +32,17 @@ export function BottomNav() {
             href={href}
             className="relative flex flex-col items-center gap-0.5 px-3 py-1.5 flex-1"
           >
-            <div className={`relative ${isActive ? "text-[#111111]" : "text-[#AAAAAA]"}`}>
+            <div className={`relative ${isActive ? "text-[#181916]" : "text-[#777A75]"}`}>
               <Icon size={21} strokeWidth={isActive ? 1.8 : 1.2} />
               {badge != null && badge > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-[#111111] rounded-full text-[9px] font-bold text-white flex items-center justify-center">
+                <span className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-[#181916] rounded-full text-[9px] font-bold text-white flex items-center justify-center">
                   {badge > 9 ? "9+" : badge}
                 </span>
               )}
             </div>
             <span
               className={`text-[9px] font-medium ${
-                isActive ? "text-[#111111]" : "text-[#AAAAAA]"
+                isActive ? "text-[#181916]" : "text-[#777A75]"
               }`}
             >
               {label}

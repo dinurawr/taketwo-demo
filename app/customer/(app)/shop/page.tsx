@@ -67,10 +67,10 @@ function BrandsView({ query }: { query: string }) {
           <Link
             key={brand.id}
             href={`/customer/brand/${brand.id}`}
-            className="flex items-center gap-4 bg-white border border-[#111111]/20 p-3 active:opacity-70 transition-opacity"
+            className="flex items-center gap-4 bg-white border border-[#181916]/20 p-3 active:opacity-70 transition-opacity"
           >
             {/* Brand logo tile */}
-            <div className="w-16 h-16 bg-[#F8F8F6] border border-[#EEEEEE] shrink-0 flex items-center justify-center relative overflow-hidden">
+            <div className="w-16 h-16 bg-[#F1EEE4] border border-[#F1EEE4] shrink-0 flex items-center justify-center relative overflow-hidden">
               <Image
                 src={brand.logoFile}
                 alt={brand.name}
@@ -85,15 +85,15 @@ function BrandsView({ query }: { query: string }) {
                   className="w-2 h-2 rounded-full shrink-0"
                   style={{ backgroundColor: brand.color }}
                 />
-                <p className="text-sm font-bold text-[#111111] truncate">{brand.name}</p>
+                <p className="text-sm font-bold text-[#181916] truncate">{brand.name}</p>
               </div>
-              <p className="text-[11px] text-[#999999] truncate">{brand.tagline}</p>
+              <p className="text-[11px] text-[#777A75] truncate">{brand.tagline}</p>
               <p className="text-[10px] text-[#BBBBBB] mt-1">
                 {brandProductCount} product{brandProductCount !== 1 ? "s" : ""} &middot;{" "}
                 {brand.followerCount.toLocaleString()} followers
               </p>
             </div>
-            <ChevronRight size={15} className="text-[#CCCCCC] shrink-0" />
+            <ChevronRight size={15} className="text-[#D6D2C4] shrink-0" />
           </Link>
         );
       })}
@@ -144,7 +144,7 @@ function SortSheet({
             className="absolute top-0 left-0 right-0 bg-white z-50 overflow-hidden"
           >
             {/* Header */}
-            <div className="flex items-center justify-center px-5 py-4 border-b border-[#F0F0F0] relative">
+            <div className="flex items-center justify-center px-5 py-4 border-b border-[#F1EEE4] relative">
               <p
                 className="text-[12px] font-bold uppercase tracking-[0.18em] text-[#111]"
                 style={{ fontFamily: "var(--font-barlow)" }}
@@ -165,7 +165,7 @@ function SortSheet({
               <button
                 key={opt.id}
                 onClick={() => { onSortChange(opt.id); onClose(); }}
-                className="flex items-center w-full px-5 py-4 border-b border-[#F0F0F0] cursor-pointer active:bg-[#F7F7F7] transition-colors"
+                className="flex items-center w-full px-5 py-4 border-b border-[#F1EEE4] cursor-pointer active:bg-[#F1EEE4] transition-colors"
                 style={{ touchAction: "manipulation" }}
               >
                 <span className={`flex-1 text-[14px] text-left font-light ${sort === opt.id ? "text-[#111] font-semibold" : "text-[#111]"}`}>
@@ -278,7 +278,7 @@ function ShopGrid() {
 
         {/* Search bar */}
         <div className="px-4 pt-1 pb-2">
-          <div className="flex items-center gap-2 border-b border-[#111111] px-1 py-3">
+          <div className="flex items-center gap-2 border-b border-[#181916] px-1 py-3">
             <Search size={15} strokeWidth={2} className="text-[#111] flex-shrink-0" />
             <input
               type="text"
@@ -411,7 +411,7 @@ export default function ShopPage() {
   return (
     <Suspense fallback={
       <div className="flex items-center justify-center h-64">
-        <div className="w-6 h-6 rounded-full border-2 border-[#859365] border-t-transparent animate-spin" />
+        <div className="w-6 h-6 rounded-full border-2 border-[#778D3F] border-t-transparent animate-spin" />
       </div>
     }>
       <ShopGrid />

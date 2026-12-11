@@ -12,8 +12,8 @@ export default function FavoritesPage() {
   return (
     <div className="flex flex-col bg-white">
       <div className="px-5 pt-2 pb-4">
-        <h1 className="text-2xl font-bold text-[#111111]">Saved</h1>
-        <p className="text-sm text-[#666666] mt-0.5">{favoriteProducts.length} items</p>
+        <h1 className="text-2xl font-bold text-[#181916]">Saved</h1>
+        <p className="text-sm text-[#6A6D68] mt-0.5">{favoriteProducts.length} items</p>
       </div>
 
       {favoriteProducts.length > 0 ? (
@@ -25,11 +25,11 @@ export default function FavoritesPage() {
       ) : (
         <div className="flex flex-col items-center justify-center py-20 px-5 text-center">
           <p className="text-5xl mb-4">🤍</p>
-          <h2 className="text-lg font-bold text-[#111111] mb-2">Nothing saved yet</h2>
-          <p className="text-sm text-[#666666] mb-6">Tap the heart on any product to save it here</p>
+          <h2 className="text-lg font-bold text-[#181916] mb-2">Nothing saved yet</h2>
+          <p className="text-sm text-[#6A6D68] mb-6">Tap the heart on any product to save it here</p>
           <Link
             href="/customer"
-            className="px-6 py-3 bg-[#859365] text-white rounded-full text-sm font-semibold"
+            className="px-6 py-3 bg-[#778D3F] text-white rounded-full text-sm font-semibold"
           >
             Browse Products
           </Link>

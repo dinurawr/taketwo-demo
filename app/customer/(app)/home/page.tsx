@@ -269,13 +269,13 @@ export default function CustomerHome() {
           )}
         </AnimatePresence>
 
-        {/* ── "tt" mark, top-left, in white over the photo (other tab pages draw the
+        {/* ── "t2" mark, top-left, in white over the photo (other tab pages draw the
             black version from the shared layout) ───────────── */}
         <Image
-          src="/tt-mark.png"
-          alt="Take Two"
-          width={26}
-          height={26}
+          src="/t2-mark.png"
+          alt="Take2"
+          width={30}
+          height={25}
           className="absolute pointer-events-none select-none"
           style={{ left: 20, top: 57, filter: "brightness(0) invert(1)" }}
         />
@@ -284,9 +284,9 @@ export default function CustomerHome() {
         <div className="absolute left-0 right-0 flex justify-center pointer-events-none" style={{ top: 48 }}>
           <p
             className="text-white leading-none uppercase"
-            style={{ fontFamily: "var(--font-barlow)", fontWeight: 900, fontSize: 44, letterSpacing: "-0.02em" }}
+            style={{ fontFamily: "var(--font-barlow)", fontWeight: 700, fontSize: 44, letterSpacing: "-0.03em" }}
           >
-            taketwo
+            take2
           </p>
         </div>
 
