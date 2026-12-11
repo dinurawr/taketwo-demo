@@ -36,8 +36,8 @@ const FONTS_HREF =
   "&display=swap";
 
 export const metadata: Metadata = {
-  title: "Take2 — Vendor Demo",
-  description: "Sri Lanka's First Collaborative Fashion Platform — Vendor Demo",
+  title: "Take2 Demo",
+  description: "Sri Lanka's best brands. One app. One checkout. A demo of the Take2 app and seller dashboard.",
 };
 
 export const viewport: Viewport = {
