@@ -109,7 +109,7 @@ export default function OrderTracking({ order, onBack }: { order: PlacedOrder; o
           <div className="flex-1 min-w-0">
             <p className="text-sm font-semibold text-[#181916]">Nuwan Perera</p>
             <p className="text-[11px] text-[#6A6D68] flex items-center gap-1">
-              Your Take2 courier · <Star size={10} className="fill-[#181916] text-[#181916]" /> 4.9
+              Your courier · <Star size={10} className="fill-[#181916] text-[#181916]" /> 4.9
             </p>
             <p className="text-[11px] text-[#6A6D68]">Scooter · WP BGL-4821</p>
           </div>
