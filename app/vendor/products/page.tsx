@@ -15,7 +15,7 @@ export default function VendorProductsPage() {
       <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-8 gap-3 md:gap-4">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">
-            <span className="text-[#0A0A0A]">Take Two </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Catalog</span>
+            <span className="text-[#0A0A0A]">Take2 </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Catalog</span>
           </h1>
           <p className="text-xs tracking-wide text-[#9B9B98] mt-2">
             {brand?.name} · {myProducts.length} products

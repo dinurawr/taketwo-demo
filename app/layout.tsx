@@ -10,7 +10,7 @@ import { FollowsProvider } from "@/lib/follows-store";
  * Geist            → all functional UI: body, product cards, prices, buttons, nav labels
  * Nunito           → pill tabs + filter chips only (SF Pro Rounded equivalent)
  * Bodoni Moda      → editorial moments only: brand storefront hero, lookbook captions
- * Barlow Condensed → TAKETWO wordmark + impact uppercase display labels only
+ * Barlow Condensed → TAKE2 wordmark + impact uppercase display labels only
  * Drop faces       → homepage drop titles only (data/drops.ts), one per brand:
  *                    Anton (Ember), Fraunces italic (Nilo), Bricolage Grotesque (Valley),
  *                    DM Serif Display italic (Halcyon), Space Grotesk (North Lane)
@@ -38,7 +38,7 @@ const FONTS_HREF =
   "&display=swap";
 
 export const metadata: Metadata = {
-  title: "Take Two — Vendor Demo",
+  title: "Take2 — Vendor Demo",
   description: "Sri Lanka's First Collaborative Fashion Platform — Vendor Demo",
 };
 

@@ -273,7 +273,7 @@ export default function CustomerHome() {
             black version from the shared layout) ───────────── */}
         <Image
           src="/tt-mark.png"
-          alt="Take Two"
+          alt="Take2"
           width={26}
           height={26}
           className="absolute pointer-events-none select-none"
@@ -286,7 +286,7 @@ export default function CustomerHome() {
             className="text-white leading-none uppercase"
             style={{ fontFamily: "var(--font-barlow)", fontWeight: 900, fontSize: 44, letterSpacing: "-0.02em" }}
           >
-            taketwo
+            take2
           </p>
         </div>
 

@@ -490,7 +490,7 @@ export default function AnalyticsPage() {
       {/* Header */}
       <div className="px-6 md:px-8 pt-6 pb-1">
         <h1 className="text-3xl font-bold tracking-tight">
-          <span className="text-[#0A0A0A]">Take Two </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Analytics</span>
+          <span className="text-[#0A0A0A]">Take2 </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Analytics</span>
         </h1>
         <p className="text-xs tracking-wide text-[#9B9B98] mt-2">{meta.description}</p>
       </div>

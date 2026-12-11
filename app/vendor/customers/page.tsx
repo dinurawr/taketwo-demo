@@ -35,7 +35,7 @@ export default function CustomersPage() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">
-          <span className="text-[#0A0A0A]">Take Two </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Customers</span>
+          <span className="text-[#0A0A0A]">Take2 </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Customers</span>
         </h1>
         <p className="text-xs tracking-wide text-[#9B9B98] mt-2">
           {stats.customers.length} buyers · {repeatCount} repeat · {frequentCount} frequent

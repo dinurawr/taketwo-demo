@@ -9,7 +9,7 @@ export default function RolePicker() {
       <div className="mb-8 text-center">
         <Image
           src="/logo-mark.png"
-          alt="Take Two"
+          alt="Take2"
           width={210}
           height={160}
           className="mx-auto"

@@ -10,7 +10,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // TakeTwo brand palette
+        // Take2 brand palette
         green:   "#859365",  // primary — "Take" green
         blue:    "#4A89C2",  // text / secondary — "Two" blue
         orange:  "#ED832B",  // accent / CTA
@@ -23,7 +23,7 @@ const config: Config = {
         // Three-family type system:
         //   Geist          → all functional UI
         //   Bodoni Moda    → editorial serif (The Iconic Canela-inspired)
-        //   Barlow Condens → TAKETWO wordmark + impact display labels
+        //   Barlow Condens → TAKE2 wordmark + impact display labels
         sans:    ["var(--font-geist)",    "Arial", "sans-serif"],
         display: ["var(--font-barlow)",   "Arial", "sans-serif"],
         serif:   ["var(--font-bodoni)",   "Georgia", "serif"],

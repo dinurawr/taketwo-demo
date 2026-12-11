@@ -51,7 +51,7 @@ body {
 
   /* Backwards-compat aliases — old --font-* names mapped to the new stack.
      --font-barlow is NOT aliased: the real Barlow Condensed is loaded in
-     layout.tsx and resolves directly (restored for the TAKETWO wordmark). */
+     layout.tsx and resolves directly (restored for the TAKE2 wordmark). */
   --font-inter:     var(--font-geist);
   --font-cormorant: var(--font-bodoni);
   --font-fraunces:  var(--font-bodoni);
