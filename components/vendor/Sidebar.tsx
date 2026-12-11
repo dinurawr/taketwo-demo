@@ -22,7 +22,7 @@ export function Sidebar() {
     <aside className="w-[220px] shrink-0 bg-white border-r border-[#E8E8E8] min-h-screen flex flex-col">
       {/* Logo */}
       <div className="pt-14 pb-5 w-full flex justify-center">
-        <Image src="/logo.png" alt="Take2" width={80} height={46} className="-translate-x-3" />
+        <Image src="/take2-logo.png" alt="Take2" width={96} height={36} />
       </div>
 
       {/* Brand card */}

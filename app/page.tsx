@@ -8,11 +8,11 @@ export default function RolePicker() {
       {/* Logo */}
       <div className="mb-8 text-center">
         <Image
-          src="/logo-mark.png"
+          src="/take2-logo.png"
           alt="Take2"
-          width={210}
-          height={160}
-          className="mx-auto"
+          width={192}
+          height={72}
+          className="mx-auto mb-3"
           priority
         />
         <p className="mt-1 text-[#666666] text-xs tracking-widest uppercase font-medium">
