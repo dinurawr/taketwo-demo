@@ -26,7 +26,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       </div>
 
       {/*
-       * Take2 "tt" mark — top-left, in the 64px band every tab page reserves under
+       * Take2 "t2" mark — top-left, in the 64px band every tab page reserves under
        * the status bar (below the clock, clear of the dynamic island). Sits after the
        * page content so it paints above the shop's sticky white header. The padding
        * makes the tap target ~40px while the mark stays 22px.
@@ -38,7 +38,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           className="absolute left-[11px] top-[28px] z-20 p-[7px]"
           style={{ touchAction: "manipulation" }}
         >
-          <Image src="/tt-mark.png" alt="" width={22} height={22} className="block" priority />
+          <Image src="/t2-mark.png" alt="" width={26} height={22} className="block" priority />
         </Link>
       )}
     </div>

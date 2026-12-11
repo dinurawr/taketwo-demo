@@ -1,14 +1,12 @@
 import Image from "next/image";
-import { products } from "@/data/products";
-import { getBrand } from "@/data/brands";
+import { SELLER, SELLER_PRODUCTS } from "@/data/seller-fixtures";
 import { CheckCircle2 } from "lucide-react";
 import { Rs } from "@/components/vendor/Rs";
 
-const VENDOR_BRAND = "serendib-style";
-
+// The vendor dashboard plays Serendib Style, whose catalogue lives with the other seller data
+// (the customer shop has a different set of brands).
 export default function VendorProductsPage() {
-  const myProducts = products.filter((p) => p.brand === VENDOR_BRAND);
-  const brand = getBrand(VENDOR_BRAND);
+  const myProducts = SELLER_PRODUCTS;
 
   return (
     <div className="p-6 md:p-8 max-w-5xl">
@@ -18,7 +16,7 @@ export default function VendorProductsPage() {
             <span className="text-[#181916]">Take2 </span><span className="text-[#778D3F]">Catalog</span>
           </h1>
           <p className="text-xs tracking-wide text-[#777A75] mt-2">
-            {brand?.name} · {myProducts.length} products
+            {SELLER.name} · {myProducts.length} products
           </p>
         </div>
         <div className="flex items-center gap-2 bg-[#EEF2E1] text-[#778D3F] px-3 py-1.5 rounded-lg text-xs font-medium shrink-0">
@@ -52,7 +50,7 @@ export default function VendorProductsPage() {
                     </div>
                     <div>
                       <p className="text-xs font-medium text-[#181916]">{product.name}</p>
-                      <p className="text-[10px] text-[#777A75] mt-0.5">★ {product.rating} ({product.reviewCount})</p>
+                      <p className="text-[10px] text-[#777A75] mt-0.5">{product.stock} in stock</p>
                     </div>
                   </div>
                 </td>
@@ -75,11 +73,11 @@ export default function VendorProductsPage() {
                 </td>
                 <td className="px-5 py-3.5">
                   <span className={`text-[11px] font-medium px-2 py-1 rounded-md ${
-                    product.inStock
+                    !product.isLowStock
                       ? "bg-[#EEF2E1] text-[#778D3F]"
                       : "bg-[#FEF2F2] text-[#DC2626]"
                   }`}>
-                    {product.inStock ? "In Stock" : "Out of Stock"}
+                    {product.isLowStock ? "Low stock" : "In stock"}
                   </span>
                 </td>
               </tr>
@@ -107,12 +105,12 @@ export default function VendorProductsPage() {
               <div className="flex items-start justify-between gap-2">
                 <p className="text-xs font-medium text-[#181916] truncate">{product.name}</p>
                 <span className={`text-[10px] font-medium px-1.5 py-0.5 rounded-md shrink-0 ${
-                  product.inStock ? "bg-[#EEF2E1] text-[#778D3F]" : "bg-[#FEF2F2] text-[#DC2626]"
+                  !product.isLowStock ? "bg-[#EEF2E1] text-[#778D3F]" : "bg-[#FEF2F2] text-[#DC2626]"
                 }`}>
-                  {product.inStock ? "In Stock" : "Out"}
+                  {product.isLowStock ? "Low" : "In stock"}
                 </span>
               </div>
-              <p className="text-[10px] text-[#777A75] mt-0.5">★ {product.rating} · {product.category}</p>
+              <p className="text-[10px] text-[#777A75] mt-0.5">{product.stock} in stock · {product.category}</p>
               <div className="flex items-center gap-2 mt-1.5">
                 <p className="font-mono-num text-xs font-semibold text-[#181916]">₨ {product.price.toLocaleString()}</p>
                 <div className="flex gap-1">
