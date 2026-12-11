@@ -80,14 +80,14 @@ function AccordionRow({
   const items = getProductsForGroup(gender, group, query);
 
   return (
-    <div className="border-b border-[#111111]/15">
+    <div className="border-b border-[#181916]/15">
       <button
         onClick={() => setOpen((o) => !o)}
         className="w-full flex items-center justify-between py-4 cursor-pointer text-left"
         style={{ touchAction: "manipulation" }}
       >
         <span
-          className="text-[14px] font-bold uppercase tracking-wide text-[#111111]"
+          className="text-[14px] font-bold uppercase tracking-wide text-[#181916]"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
           {group.label}

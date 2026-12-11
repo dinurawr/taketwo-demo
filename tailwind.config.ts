@@ -11,23 +11,30 @@ const config: Config = {
     extend: {
       colors: {
         // Take2 brand palette
-        green:   "#859365",  // primary — "Take" green
-        blue:    "#4A89C2",  // text / secondary — "Two" blue
-        orange:  "#ED832B",  // accent / CTA
-        ink:     "#111111",  // strong headlines
-        muted:   "#666666",
-        "muted-light": "#999999",
-        "off-white": "#F8F8F6",
+        green:   "#778D3F",  // green for text and accents on white
+        pistachio: "#A3BA66", // accents and highlights
+        blue:    "#181916",  // old "Two" blue, now ink
+        orange:  "#181916",  // old accent, now ink
+        ink:     "#181916",  // primary text and dark buttons
+        oat:     "#F1EEE4",  // secondary backgrounds and cards
+        muted:   "#6A6D68",  // graphite for secondary text
+        "muted-light": "#777A75",
+        "off-white": "#F1EEE4",
       },
       fontFamily: {
-        // Three-family type system:
-        //   Geist          → all functional UI
-        //   Bodoni Moda    → editorial serif (The Iconic Canela-inspired)
-        //   Barlow Condens → TAKE2 wordmark + impact display labels
-        sans:    ["var(--font-geist)",    "Arial", "sans-serif"],
-        display: ["var(--font-barlow)",   "Arial", "sans-serif"],
-        serif:   ["var(--font-bodoni)",   "Georgia", "serif"],
-        script:  ["var(--font-bodoni)",   "Georgia", "serif"], // legacy alias
+        // DM Sans everywhere (Take2 brand font). The other names point at it too.
+        sans:    ["var(--font-dm)", "Arial", "sans-serif"],
+        display: ["var(--font-dm)", "Arial", "sans-serif"],
+        serif:   ["var(--font-dm)", "Arial", "sans-serif"],
+        script:  ["var(--font-dm)", "Arial", "sans-serif"],
+      },
+      fontWeight: {
+        // Brand weights stop at 400: "light" renders as regular
+        thin: "400",
+        extralight: "400",
+        light: "400",
+        extrabold: "700",
+        black: "700",
       },
       borderRadius: {
         "4xl": "2rem",

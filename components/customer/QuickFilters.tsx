@@ -39,8 +39,8 @@ export function QuickFilters({
 
   const chipBase =
     "shrink-0 flex items-center gap-1.5 border px-3 py-2 text-[11px] font-semibold uppercase tracking-wide transition-colors cursor-pointer";
-  const on = "bg-[#111111] text-white border-[#111111]";
-  const off = "bg-white text-[#111111] border-[#111111]";
+  const on = "bg-[#181916] text-white border-[#181916]";
+  const off = "bg-white text-[#181916] border-[#181916]";
 
   return (
     <div className="flex gap-2 overflow-x-auto scrollbar-none px-4 pt-3">
@@ -79,7 +79,7 @@ export function QuickFilters({
             style={{ touchAction: "manipulation" }}
           >
             {c.label}
-            <span className={active ? "text-white/60" : "text-[#111111]/40"}>{c.count}</span>
+            <span className={active ? "text-white/60" : "text-[#181916]/40"}>{c.count}</span>
           </button>
         );
       })}

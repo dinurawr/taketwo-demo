@@ -28,9 +28,9 @@ const STATUS_FILTERS: { key: StatusGroup; label: string }[] = [
 
 const STATUS_META: Record<StatusGroup, { label: string; color: string }> = {
   all:      { label: "All",      color: "" },
-  active:   { label: "Active",   color: "text-[#16A34A] bg-[#F0FDF4]" },
+  active:   { label: "Active",   color: "text-[#778D3F] bg-[#EEF2E1]" },
   returns:  { label: "Returns",  color: "text-[#DC2626] bg-[#FEF2F2]" },
-  complete: { label: "Complete", color: "text-[#6B6B68] bg-[#F0F0EC]" },
+  complete: { label: "Complete", color: "text-[#6A6D68] bg-[#F1EEE4]" },
 };
 
 function getStatusGroup(status: OrderStatus): StatusGroup {
@@ -75,9 +75,9 @@ export default function OrdersPage() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">
-          <span className="text-[#0A0A0A]">Take2 </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Orders</span>
+          <span className="text-[#181916]">Take2 </span><span className="text-[#778D3F]">Orders</span>
         </h1>
-        <p className="text-xs tracking-wide text-[#9B9B98] mt-2">All orders attributed to your store</p>
+        <p className="text-xs tracking-wide text-[#777A75] mt-2">All orders attributed to your store</p>
       </div>
 
       {/* KPIs */}
@@ -87,9 +87,9 @@ export default function OrdersPage() {
           { label: "Revenue",          value: totalRevenue,                                                        currency: true  },
           { label: "Avg. Order Value", value: periodOrders.length ? avgOrderValue : null,                          currency: true  },
         ].map(({ label, value, currency }) => (
-          <div key={label} className="bg-white rounded-xl p-4 border border-[#E8E8E4]">
-            <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-1.5">{label}</p>
-            <p className="font-mono-num text-xl font-semibold text-[#111111]">
+          <div key={label} className="bg-white rounded-xl p-4 border border-[#E6E3D9]">
+            <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-1.5">{label}</p>
+            <p className="font-mono-num text-xl font-semibold text-[#181916]">
               {currency && value !== null
                 ? <Rs value={value as number} />
                 : (value === null ? "—" : value)}
@@ -107,15 +107,15 @@ export default function OrdersPage() {
               onClick={() => setTimePeriod(key)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all cursor-pointer whitespace-nowrap ${
                 timePeriod === key
-                  ? "bg-[#111111] text-white border-[#111111]"
-                  : "bg-white text-[#6B6B68] border-[#E8E8E4] hover:border-[#9B9B98]"
+                  ? "bg-[#181916] text-white border-[#181916]"
+                  : "bg-white text-[#6A6D68] border-[#E6E3D9] hover:border-[#777A75]"
               }`}
             >
               {label}
             </button>
           ))}
         </div>
-        <div className="w-px h-4 bg-[#E8E8E4] hidden sm:block" />
+        <div className="w-px h-4 bg-[#E6E3D9] hidden sm:block" />
         <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none">
           {STATUS_FILTERS.map(({ key, label }) => {
             const count = key === "all"
@@ -127,8 +127,8 @@ export default function OrdersPage() {
                 onClick={() => setStatusFilter(key)}
                 className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all cursor-pointer whitespace-nowrap ${
                   statusFilter === key
-                    ? "bg-[#111111] text-white border-[#111111]"
-                    : "bg-white text-[#6B6B68] border-[#E8E8E4] hover:border-[#9B9B98]"
+                    ? "bg-[#181916] text-white border-[#181916]"
+                    : "bg-white text-[#6A6D68] border-[#E6E3D9] hover:border-[#777A75]"
                 }`}
               >
                 {label} <span className="opacity-50 font-mono-num">({count})</span>
@@ -139,18 +139,18 @@ export default function OrdersPage() {
       </div>
 
       {/* Table */}
-      <div className="bg-white rounded-xl border border-[#E8E8E4] overflow-hidden">
+      <div className="bg-white rounded-xl border border-[#E6E3D9] overflow-hidden">
         {filtered.length === 0 ? (
-          <div className="flex flex-col items-center justify-center py-20 text-[#9B9B98]">
-            <p className="text-sm font-medium text-[#111111] mb-1">No orders match</p>
+          <div className="flex flex-col items-center justify-center py-20 text-[#777A75]">
+            <p className="text-sm font-medium text-[#181916] mb-1">No orders match</p>
             <p className="text-xs">Try a different period or status filter</p>
           </div>
         ) : (
           <>
             {/* Desktop header */}
-            <div className="hidden md:grid grid-cols-[1.2fr_1fr_1.2fr_120px_110px] gap-x-4 px-5 py-3 border-b border-[#F0F0EC] bg-[#FAFAF8]">
+            <div className="hidden md:grid grid-cols-[1.2fr_1fr_1.2fr_120px_110px] gap-x-4 px-5 py-3 border-b border-[#F1EEE4] bg-[#F1EEE4]">
               {["Order", "Customer", "Items", "Total", "Status"].map((h) => (
-                <p key={h} className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest">{h}</p>
+                <p key={h} className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest">{h}</p>
               ))}
             </div>
 
@@ -163,36 +163,36 @@ export default function OrdersPage() {
               return (
                 <div
                   key={order.id}
-                  className={`px-5 py-3.5 hover:bg-[#FAFAF8] transition-colors ${!isLast ? "border-b border-[#F0F0EC]" : ""}`}
+                  className={`px-5 py-3.5 hover:bg-[#F1EEE4] transition-colors ${!isLast ? "border-b border-[#F1EEE4]" : ""}`}
                 >
                   {/* Desktop row */}
                   <div className="hidden md:grid grid-cols-[1.2fr_1fr_1.2fr_120px_110px] gap-x-4 items-center">
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-9 h-9 rounded-lg overflow-hidden bg-[#F0F0EC] shrink-0">
+                      <div className="w-9 h-9 rounded-lg overflow-hidden bg-[#F1EEE4] shrink-0">
                         <Image src={firstItem.image} alt={firstItem.productName} width={36} height={36} className="object-cover w-full h-full" />
                       </div>
                       <div className="min-w-0">
-                        <p className="font-mono-num text-xs font-medium text-[#111111] truncate">{order.id}</p>
-                        <p className="font-mono-num text-[10px] text-[#9B9B98]">
+                        <p className="font-mono-num text-xs font-medium text-[#181916] truncate">{order.id}</p>
+                        <p className="font-mono-num text-[10px] text-[#777A75]">
                           {new Date(order.placedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}
                         </p>
                       </div>
                     </div>
 
                     <div className="min-w-0">
-                      <p className="text-xs font-medium text-[#111111] truncate">{abbreviateName(order.customerName)}</p>
-                      <p className="text-[10px] text-[#9B9B98] truncate">{order.customerAddress.split(",").pop()?.trim()}</p>
+                      <p className="text-xs font-medium text-[#181916] truncate">{abbreviateName(order.customerName)}</p>
+                      <p className="text-[10px] text-[#777A75] truncate">{order.customerAddress.split(",").pop()?.trim()}</p>
                     </div>
 
                     <div className="min-w-0">
-                      <p className="text-xs text-[#111111] truncate">
+                      <p className="text-xs text-[#181916] truncate">
                         {firstItem.productName}
-                        {order.items.length > 1 && <span className="text-[#9B9B98]"> +{order.items.length - 1}</span>}
+                        {order.items.length > 1 && <span className="text-[#777A75]"> +{order.items.length - 1}</span>}
                       </p>
-                      <p className="text-[10px] text-[#9B9B98]">{firstItem.size} · {firstItem.color}</p>
+                      <p className="text-[10px] text-[#777A75]">{firstItem.size} · {firstItem.color}</p>
                     </div>
 
-                    <p className="font-mono-num text-sm font-semibold text-[#111111]">
+                    <p className="font-mono-num text-sm font-semibold text-[#181916]">
                       <Rs value={order.total} />
                     </p>
 
@@ -203,19 +203,19 @@ export default function OrdersPage() {
 
                   {/* Mobile card */}
                   <div className="md:hidden flex items-start gap-3">
-                    <div className="w-11 h-11 rounded-lg overflow-hidden bg-[#F0F0EC] shrink-0">
+                    <div className="w-11 h-11 rounded-lg overflow-hidden bg-[#F1EEE4] shrink-0">
                       <Image src={firstItem.image} alt={firstItem.productName} width={44} height={44} className="object-cover w-full h-full" />
                     </div>
                     <div className="flex-1 min-w-0">
                       <div className="flex items-center justify-between gap-2">
-                        <p className="font-mono-num text-xs font-medium text-[#111111] truncate">{order.id}</p>
-                        <p className="font-mono-num text-sm font-semibold text-[#111111] shrink-0"><Rs value={order.total} /></p>
+                        <p className="font-mono-num text-xs font-medium text-[#181916] truncate">{order.id}</p>
+                        <p className="font-mono-num text-sm font-semibold text-[#181916] shrink-0"><Rs value={order.total} /></p>
                       </div>
-                      <p className="text-xs text-[#6B6B68] mt-0.5 truncate">{abbreviateName(order.customerName)}</p>
-                      <p className="text-[11px] text-[#9B9B98] mt-0.5 truncate">{firstItem.productName} · {firstItem.size}</p>
+                      <p className="text-xs text-[#6A6D68] mt-0.5 truncate">{abbreviateName(order.customerName)}</p>
+                      <p className="text-[11px] text-[#777A75] mt-0.5 truncate">{firstItem.productName} · {firstItem.size}</p>
                       <div className="flex items-center gap-2 mt-1.5">
                         <span className={`text-[10px] font-semibold px-2 py-0.5 rounded-lg ${meta.color}`}>{meta.label}</span>
-                        <span className="font-mono-num text-[10px] text-[#9B9B98]">
+                        <span className="font-mono-num text-[10px] text-[#777A75]">
                           {new Date(order.placedAt).toLocaleDateString("en-GB", { day: "numeric", month: "short" })}
                         </span>
                       </div>

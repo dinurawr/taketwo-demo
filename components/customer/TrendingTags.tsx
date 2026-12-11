@@ -16,7 +16,7 @@ export function TrendingTags({ title = "Trending Searches" }: { title?: string }
     <div className="px-4 py-3">
       {title && (
         <p
-          className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#111111] mb-2.5"
+          className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#181916] mb-2.5"
           style={{ fontFamily: "var(--font-barlow)" }}
         >
           {title}
@@ -27,7 +27,7 @@ export function TrendingTags({ title = "Trending Searches" }: { title?: string }
           <Link
             key={t.label}
             href={t.href}
-            className="shrink-0 flex items-center gap-1 border border-[#111111] px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-[#111111] active:bg-[#111111] active:text-white transition-colors"
+            className="shrink-0 flex items-center gap-1 border border-[#181916] px-3 py-2 text-[11px] font-semibold uppercase tracking-wide text-[#181916] active:bg-[#181916] active:text-white transition-colors"
             style={{ touchAction: "manipulation" }}
           >
             {t.label}

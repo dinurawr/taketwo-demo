@@ -52,11 +52,11 @@ export function PriceRangeSlider({
       {/* Slider track container */}
       <div className="relative h-10 flex items-center">
         {/* Base track */}
-        <div className="absolute left-0 right-0 h-[3px] bg-[#E5E5E5] rounded-full" />
+        <div className="absolute left-0 right-0 h-[3px] bg-[#E6E3D9] rounded-full" />
 
         {/* Active range fill */}
         <div
-          className="absolute h-[3px] bg-[#111111] rounded-full"
+          className="absolute h-[3px] bg-[#181916] rounded-full"
           style={{ left: `${lowPct}%`, width: `${highPct - lowPct}%` }}
         />
 

@@ -22,7 +22,7 @@ export default function BrandStorefront({
 
   if (!brand) {
     return (
-      <div className="flex flex-col items-center justify-center h-full text-[#999999] text-sm">
+      <div className="flex flex-col items-center justify-center h-full text-[#777A75] text-sm">
         Brand not found.
       </div>
     );
@@ -77,7 +77,7 @@ export default function BrandStorefront({
             className="px-4 py-1.5 rounded-full text-xs font-bold transition-all"
             style={{
               backgroundColor: following ? brand.color : "rgba(255,255,255,0.92)",
-              color: following ? brand.textColor : "#111111",
+              color: following ? brand.textColor : "#181916",
             }}
           >
             {following ? "Following" : "Follow"}
@@ -132,23 +132,23 @@ export default function BrandStorefront({
 
       {/* Section count header */}
       <div className="px-4 mb-4">
-        <p className="text-[11px] uppercase tracking-widest text-[#999999] font-semibold">
+        <p className="text-[11px] uppercase tracking-widest text-[#777A75] font-semibold">
           Shop the collection
         </p>
-        <p className="text-lg font-bold text-[#111111] mt-0.5">
+        <p className="text-lg font-bold text-[#181916] mt-0.5">
           {brandProducts.length} pieces
         </p>
       </div>
 
       {/* Category-grouped product sections */}
       {brandProducts.length === 0 ? (
-        <p className="text-center text-sm text-[#999999] py-10">No products yet.</p>
+        <p className="text-center text-sm text-[#777A75] py-10">No products yet.</p>
       ) : (
         <div className="flex flex-col gap-7">
           {sections.map(([label, items]) => (
             <section key={label}>
               <h2
-                className="px-4 mb-3 text-[15px] font-bold uppercase tracking-wide text-[#111111]"
+                className="px-4 mb-3 text-[15px] font-bold uppercase tracking-wide text-[#181916]"
                 style={{ fontFamily: "var(--font-barlow)" }}
               >
                 {label}

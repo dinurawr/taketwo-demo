@@ -284,7 +284,7 @@ export default function CustomerHome() {
         <div className="absolute left-0 right-0 flex justify-center pointer-events-none" style={{ top: 48 }}>
           <p
             className="text-white leading-none uppercase"
-            style={{ fontFamily: "var(--font-barlow)", fontWeight: 900, fontSize: 44, letterSpacing: "-0.02em" }}
+            style={{ fontFamily: "var(--font-barlow)", fontWeight: 700, fontSize: 44, letterSpacing: "-0.03em" }}
           >
             take2
           </p>

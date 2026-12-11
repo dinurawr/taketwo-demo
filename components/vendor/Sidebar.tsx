@@ -19,7 +19,7 @@ export function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <aside className="w-[220px] shrink-0 bg-white border-r border-[#E8E8E8] min-h-screen flex flex-col">
+    <aside className="w-[220px] shrink-0 bg-white border-r border-[#E6E3D9] min-h-screen flex flex-col">
       {/* Logo */}
       <div className="pt-14 pb-5 w-full flex justify-center">
         <Image src="/take2-logo.png" alt="Take2" width={96} height={36} />
@@ -27,7 +27,7 @@ export function Sidebar() {
 
       {/* Brand card */}
       <div className="px-4 pb-5">
-        <div className="bg-gradient-to-br from-[#111111] via-[#0a2818] to-[#14532d] rounded-xl px-3 py-3 flex items-center gap-3">
+        <div className="bg-gradient-to-br from-[#181916] via-[#181916] to-[#778d3f] rounded-xl px-3 py-3 flex items-center gap-3">
           <div className="w-9 h-9 rounded-lg bg-white/10 border border-white/10 flex items-center justify-center shrink-0">
             <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
               <text x="11" y="15.5" textAnchor="middle" fontSize="11" fontWeight="700" fontFamily="Georgia, serif" fill="white" letterSpacing="0.5">SS</text>
@@ -37,7 +37,7 @@ export function Sidebar() {
             <p className="text-[12px] font-semibold text-white truncate leading-tight">
               {SELLER.name}
             </p>
-            <p className="text-[10px] text-[#4ade80] mt-0.5">
+            <p className="text-[10px] text-[#a3ba66] mt-0.5">
               {SELLER.followerCount.toLocaleString()} followers
             </p>
           </div>
@@ -45,7 +45,7 @@ export function Sidebar() {
       </div>
 
       {/* Divider */}
-      <div className="mx-4 h-px bg-[#F0F0F0] mb-2" />
+      <div className="mx-4 h-px bg-[#F1EEE4] mb-2" />
 
       {/* Nav */}
       <nav className="flex-1 px-3 py-2 space-y-0.5">
@@ -57,8 +57,8 @@ export function Sidebar() {
               href={href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg transition-all ${
                 isActive
-                  ? "bg-[#F2F2F2] text-[#0A0A0A]"
-                  : "text-[#737373] hover:text-[#0A0A0A] hover:bg-[#F7F7F7]"
+                  ? "bg-[#F1EEE4] text-[#181916]"
+                  : "text-[#6A6D68] hover:text-[#181916] hover:bg-[#F1EEE4]"
               }`}
             >
               <Icon size={15} strokeWidth={isActive ? 2 : 1.5} className="shrink-0" />
@@ -69,10 +69,10 @@ export function Sidebar() {
       </nav>
 
       {/* Footer */}
-      <div className="px-4 py-4 border-t border-[#F0F0F0]">
+      <div className="px-4 py-4 border-t border-[#F1EEE4]">
         <Link
           href="/"
-          className="flex items-center gap-2 text-[#A3A3A3] hover:text-[#0A0A0A] text-[12px] transition-colors px-3 py-2 rounded-lg hover:bg-[#F7F7F7]"
+          className="flex items-center gap-2 text-[#777A75] hover:text-[#181916] text-[12px] transition-colors px-3 py-2 rounded-lg hover:bg-[#F1EEE4]"
         >
           <ChevronLeft size={13} />
           <span>Back to storefront</span>

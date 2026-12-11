@@ -6,7 +6,7 @@ export default function VendorLayout({ children }: { children: React.ReactNode }
   return (
     <>
       <DemoBanner />
-      <div className="flex min-h-screen bg-[#F7F6F3]">
+      <div className="flex min-h-screen bg-[#F1EEE4]">
         {/* Sidebar — desktop only */}
         <div className="hidden md:block shrink-0">
           <Sidebar />

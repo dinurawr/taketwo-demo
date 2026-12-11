@@ -33,46 +33,46 @@ export default function SearchPage() {
       {/* Header */}
       <div className="flex items-center gap-3 px-5 pt-2 pb-3">
         <Link href="/customer">
-          <ChevronLeft size={20} strokeWidth={1.5} className="text-[#111111]" />
+          <ChevronLeft size={20} strokeWidth={1.5} className="text-[#181916]" />
         </Link>
-        <div className="flex-1 flex items-center gap-2 bg-[#F8F8F6] rounded-full px-4 py-2.5 border border-[#E8E8E8]">
-          <Search size={16} className="text-[#999999] shrink-0" />
+        <div className="flex-1 flex items-center gap-2 bg-[#F1EEE4] rounded-full px-4 py-2.5 border border-[#E6E3D9]">
+          <Search size={16} className="text-[#777A75] shrink-0" />
           <input
             type="text"
             placeholder="Search products, brands..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            className="flex-1 bg-transparent text-sm text-[#111111] placeholder:text-[#999999] outline-none"
+            className="flex-1 bg-transparent text-sm text-[#181916] placeholder:text-[#777A75] outline-none"
             autoFocus
           />
           {query && (
             <button onClick={() => setQuery("")}>
-              <X size={14} className="text-[#999999]" />
+              <X size={14} className="text-[#777A75]" />
             </button>
           )}
         </div>
         <button
           onClick={() => setShowFilters(!showFilters)}
           className={`w-9 h-9 rounded-full flex items-center justify-center border-2 transition-colors ${
-            showFilters ? "bg-[#859365] border-[#859365]" : "bg-white border-[#E8E8E8]"
+            showFilters ? "bg-[#778D3F] border-[#778D3F]" : "bg-white border-[#E6E3D9]"
           }`}
         >
           <SlidersHorizontal
             size={16}
-            className={showFilters ? "text-white" : "text-[#111111]"}
+            className={showFilters ? "text-white" : "text-[#181916]"}
           />
         </button>
       </div>
 
       {/* Filters panel */}
       {showFilters && (
-        <div className="mx-5 mb-4 bg-[#F8F8F6] rounded-2xl p-4 border border-[#E8E8E8]">
-          <p className="text-xs font-bold text-[#111111] mb-2 uppercase tracking-wide">Brand</p>
+        <div className="mx-5 mb-4 bg-[#F1EEE4] rounded-2xl p-4 border border-[#E6E3D9]">
+          <p className="text-xs font-bold text-[#181916] mb-2 uppercase tracking-wide">Brand</p>
           <div className="flex flex-wrap gap-1.5 mb-4">
             <button
               onClick={() => setSelectedBrand(null)}
               className={`px-3 py-1 rounded-full text-xs font-semibold border-2 transition-colors ${
-                !selectedBrand ? "bg-[#859365] text-white border-[#859365]" : "text-[#111111] border-[#E8E8E8]"
+                !selectedBrand ? "bg-[#778D3F] text-white border-[#778D3F]" : "text-[#181916] border-[#E6E3D9]"
               }`}
             >
               All
@@ -83,15 +83,15 @@ export default function SearchPage() {
                 onClick={() => setSelectedBrand(b === selectedBrand ? null : b)}
                 className={`px-3 py-1 rounded-full text-xs font-semibold border-2 transition-colors capitalize ${
                   selectedBrand === b
-                    ? "bg-[#859365] text-white border-[#859365]"
-                    : "text-[#111111] border-[#E8E8E8]"
+                    ? "bg-[#778D3F] text-white border-[#778D3F]"
+                    : "text-[#181916] border-[#E6E3D9]"
                 }`}
               >
                 {b.replace("-", " ")}
               </button>
             ))}
           </div>
-          <p className="text-xs font-bold text-[#111111] mb-2 uppercase tracking-wide">
+          <p className="text-xs font-bold text-[#181916] mb-2 uppercase tracking-wide">
             Max Price: LKR {maxPrice.toLocaleString()}
           </p>
           <input
@@ -101,7 +101,7 @@ export default function SearchPage() {
             step={500}
             value={maxPrice}
             onChange={(e) => setMaxPrice(Number(e.target.value))}
-            className="w-full accent-[#ED832B]"
+            className="w-full accent-[#181916]"
           />
         </div>
       )}
@@ -109,7 +109,7 @@ export default function SearchPage() {
       {/* Trending searches — hard-edge tag row, shown before a query is typed */}
       {query === "" && !selectedBrand && <TrendingTags />}
 
-      <p className="px-5 mb-3 text-xs text-[#999999]">
+      <p className="px-5 mb-3 text-xs text-[#777A75]">
         {filtered.length} result{filtered.length !== 1 ? "s" : ""}
         {query ? ` for "${query}"` : ""}
       </p>
@@ -120,9 +120,9 @@ export default function SearchPage() {
         ))}
       </div>
       {filtered.length === 0 && (
-        <div className="text-center py-16 text-[#999999]">
+        <div className="text-center py-16 text-[#777A75]">
           <p className="text-4xl mb-4">🔍</p>
-          <p className="font-medium text-[#111111]">No results found</p>
+          <p className="font-medium text-[#181916]">No results found</p>
           <p className="text-sm mt-1">Try different keywords or filters</p>
         </div>
       )}

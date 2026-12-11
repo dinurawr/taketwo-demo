@@ -91,7 +91,7 @@ const ACTIVE_CAMPAIGNS = [
 // ── Phone mockups ─────────────────────────────────────────────────────────────
 function SplashMockup({ active }: { active: boolean }) {
   return (
-    <div className={`w-14 h-24 rounded-xl relative overflow-hidden shrink-0 transition-colors ${active ? "bg-[#111111]" : "bg-[#1A1A1A]"} border border-white/10`}>
+    <div className={`w-14 h-24 rounded-xl relative overflow-hidden shrink-0 transition-colors ${active ? "bg-[#181916]" : "bg-[#181916]"} border border-white/10`}>
       <div className="absolute inset-0 flex flex-col items-center justify-center gap-2">
         <div className="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center">
           <div className="w-4 h-4 rounded-md bg-white/50" />
@@ -113,21 +113,21 @@ function SplashMockup({ active }: { active: boolean }) {
 
 function FYPMockup({ active }: { active: boolean }) {
   return (
-    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#111111]" : "border-[#E8E8E4]"} bg-white`}>
+    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#181916]" : "border-[#E6E3D9]"} bg-white`}>
       <div className="p-1.5 space-y-1">
         <div className="flex items-center gap-1 mb-1">
-          <div className="w-2 h-2 rounded-full bg-[#E8E8E4]" />
-          <div className="h-1 w-6 bg-[#E8E8E4] rounded" />
+          <div className="w-2 h-2 rounded-full bg-[#E6E3D9]" />
+          <div className="h-1 w-6 bg-[#E6E3D9] rounded" />
         </div>
-        <div className="h-3 bg-[#F0F0EC] rounded" />
-        <div className={`h-7 rounded relative transition-colors ${active ? "bg-[#111111]" : "bg-[#333]"}`}>
+        <div className="h-3 bg-[#F1EEE4] rounded" />
+        <div className={`h-7 rounded relative transition-colors ${active ? "bg-[#181916]" : "bg-[#333]"}`}>
           <div className="absolute top-0.5 right-0.5 bg-white/20 rounded px-0.5">
             <span className="text-[4px] text-white leading-none">Sponsored</span>
           </div>
           <div className="absolute bottom-1 left-1 right-1 h-0.5 bg-white/30 rounded" />
         </div>
-        <div className="h-3 bg-[#F0F0EC] rounded opacity-60" />
-        <div className="h-2.5 bg-[#F0F0EC] rounded opacity-30" />
+        <div className="h-3 bg-[#F1EEE4] rounded opacity-60" />
+        <div className="h-2.5 bg-[#F1EEE4] rounded opacity-30" />
       </div>
     </div>
   );
@@ -135,12 +135,12 @@ function FYPMockup({ active }: { active: boolean }) {
 
 function SearchMockup({ active }: { active: boolean }) {
   return (
-    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#111111]" : "border-[#E8E8E4]"} bg-white`}>
+    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#181916]" : "border-[#E6E3D9]"} bg-white`}>
       <div className="p-1.5">
-        <div className="h-2.5 bg-[#F0F0EC] rounded-full mb-2 flex items-center px-1">
-          <div className="w-1.5 h-1.5 rounded-full bg-[#C8C8C4]" />
+        <div className="h-2.5 bg-[#F1EEE4] rounded-full mb-2 flex items-center px-1">
+          <div className="w-1.5 h-1.5 rounded-full bg-[#D6D2C4]" />
         </div>
-        <div className={`h-7 rounded mb-1.5 relative px-1 flex flex-col justify-center gap-0.5 transition-colors ${active ? "bg-[#111111]" : "bg-[#222]"}`}>
+        <div className={`h-7 rounded mb-1.5 relative px-1 flex flex-col justify-center gap-0.5 transition-colors ${active ? "bg-[#181916]" : "bg-[#222]"}`}>
           <div className="flex items-center gap-0.5">
             <div className="bg-white/20 rounded px-0.5 shrink-0">
               <span className="text-[4px] text-white/80 leading-tight">Ad</span>
@@ -150,9 +150,9 @@ function SearchMockup({ active }: { active: boolean }) {
           <div className="h-0.5 w-2/3 bg-white/30 rounded" />
         </div>
         <div className="space-y-1">
-          <div className="h-4 bg-[#F0F0EC] rounded" />
-          <div className="h-4 bg-[#F0F0EC] rounded opacity-50" />
-          <div className="h-3 bg-[#F0F0EC] rounded opacity-25" />
+          <div className="h-4 bg-[#F1EEE4] rounded" />
+          <div className="h-4 bg-[#F1EEE4] rounded opacity-50" />
+          <div className="h-3 bg-[#F1EEE4] rounded opacity-25" />
         </div>
       </div>
     </div>
@@ -161,23 +161,23 @@ function SearchMockup({ active }: { active: boolean }) {
 
 function VideoMockup({ active }: { active: boolean }) {
   return (
-    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#111111]" : "border-[#E8E8E4]"} bg-white`}>
+    <div className={`w-14 h-24 rounded-xl border overflow-hidden shrink-0 transition-colors ${active ? "border-[#181916]" : "border-[#E6E3D9]"} bg-white`}>
       <div className="p-1.5">
         <div className="flex items-center gap-1 mb-1">
-          <div className="w-2 h-2 rounded-full bg-[#E8E8E4]" />
-          <div className="h-1 w-6 bg-[#E8E8E4] rounded" />
+          <div className="w-2 h-2 rounded-full bg-[#E6E3D9]" />
+          <div className="h-1 w-6 bg-[#E6E3D9] rounded" />
         </div>
         {/* Video card with play glyph */}
-        <div className={`h-12 rounded relative flex items-center justify-center transition-colors ${active ? "bg-[#111111]" : "bg-[#333]"}`}>
+        <div className={`h-12 rounded relative flex items-center justify-center transition-colors ${active ? "bg-[#181916]" : "bg-[#333]"}`}>
           <div className="w-4 h-4 rounded-full bg-white/90 flex items-center justify-center">
-            <Play size={7} className="text-[#111111] translate-x-[0.5px]" fill="currentColor" />
+            <Play size={7} className="text-[#181916] translate-x-[0.5px]" fill="currentColor" />
           </div>
           <div className="absolute top-0.5 right-0.5 bg-white/20 rounded px-0.5">
             <span className="text-[4px] text-white/80 leading-none">0:15</span>
           </div>
         </div>
-        <div className="h-2 bg-[#F0F0EC] rounded mt-1.5 opacity-60" />
-        <div className="h-2 bg-[#F0F0EC] rounded mt-1 opacity-30" />
+        <div className="h-2 bg-[#F1EEE4] rounded mt-1.5 opacity-60" />
+        <div className="h-2 bg-[#F1EEE4] rounded mt-1 opacity-30" />
       </div>
     </div>
   );
@@ -252,25 +252,25 @@ export default function MarketingPage() {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl font-bold tracking-tight">
-          <span className="text-[#0A0A0A]">Take2 </span><span className="bg-gradient-to-r from-[#16A34A] to-[#4ADE80] bg-clip-text text-transparent">Ads</span>
+          <span className="text-[#181916]">Take2 </span><span className="text-[#778D3F]">Ads</span>
         </h1>
-        <p className="text-xs tracking-wide text-[#9B9B98] mt-2">Reach more shoppers — on their feed, in search, and before they open the app.</p>
+        <p className="text-xs tracking-wide text-[#777A75] mt-2">Reach more shoppers — on their feed, in search, and before they open the app.</p>
       </div>
 
       {/* Toast */}
       {toast && (
-        <div className="flex items-center gap-2 bg-[#F0FDF4] border border-[#BBF7D0] rounded-xl px-4 py-3 mb-6">
-          <Check size={13} className="text-[#16A34A] shrink-0" />
-          <p className="text-sm font-medium text-[#111111]">{toast}</p>
+        <div className="flex items-center gap-2 bg-[#EEF2E1] border border-[#D5E0B5] rounded-xl px-4 py-3 mb-6">
+          <Check size={13} className="text-[#778D3F] shrink-0" />
+          <p className="text-sm font-medium text-[#181916]">{toast}</p>
         </div>
       )}
 
       {/* Running campaigns */}
       <div className="mb-8">
         <div className="flex items-center gap-2 mb-3">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#16A34A]" />
-          <p className="text-[11px] font-semibold text-[#111111] uppercase tracking-widest">
-            Running <span className="text-[#16A34A]">{ACTIVE_CAMPAIGNS.length}</span>
+          <span className="w-1.5 h-1.5 rounded-full bg-[#778D3F]" />
+          <p className="text-[11px] font-semibold text-[#181916] uppercase tracking-widest">
+            Running <span className="text-[#778D3F]">{ACTIVE_CAMPAIGNS.length}</span>
           </p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
@@ -282,26 +282,26 @@ export default function MarketingPage() {
                 key={c.id}
                 onClick={() => setExpandedCampaign(isOpen ? null : c.id)}
                 className={`text-left bg-white rounded-xl border p-4 transition-all cursor-pointer w-full ${
-                  isOpen ? "border-[#111111] ring-1 ring-[#111111]" : "border-[#E8E8E4] hover:border-[#9B9B98]"
+                  isOpen ? "border-[#181916] ring-1 ring-[#181916]" : "border-[#E6E3D9] hover:border-[#777A75]"
                 }`}
               >
                 <div className="flex items-start justify-between mb-3">
                   <div>
-                    <p className="text-xs font-medium text-[#111111]">{c.product}</p>
-                    <p className="text-[11px] text-[#16A34A] font-medium mt-0.5">{c.type}</p>
+                    <p className="text-xs font-medium text-[#181916]">{c.product}</p>
+                    <p className="text-[11px] text-[#778D3F] font-medium mt-0.5">{c.type}</p>
                   </div>
                   <span className={`text-[10px] font-semibold px-2 py-1 rounded-md shrink-0 ${
-                    c.daysLeft <= 3 ? "text-[#DC2626] bg-[#FEF2F2]" : "text-[#16A34A] bg-[#F0FDF4]"
+                    c.daysLeft <= 3 ? "text-[#DC2626] bg-[#FEF2F2]" : "text-[#778D3F] bg-[#EEF2E1]"
                   }`}>
                     {c.daysLeft}d left
                   </span>
                 </div>
-                <div className="h-1 bg-[#F0F0EC] rounded-full overflow-hidden mb-2">
-                  <div className="h-full bg-[#111111] rounded-full" style={{ width: `${pct}%` }} />
+                <div className="h-1 bg-[#F1EEE4] rounded-full overflow-hidden mb-2">
+                  <div className="h-full bg-[#181916] rounded-full" style={{ width: `${pct}%` }} />
                 </div>
                 <div className="flex justify-between">
-                  <p className="font-mono-num text-[10px] text-[#9B9B98]"><Rs value={c.spent} /> spent</p>
-                  <p className="font-mono-num text-[10px] text-[#9B9B98]"><Rs value={c.budget} /> budget</p>
+                  <p className="font-mono-num text-[10px] text-[#777A75]"><Rs value={c.spent} /> spent</p>
+                  <p className="font-mono-num text-[10px] text-[#777A75]"><Rs value={c.budget} /> budget</p>
                 </div>
               </button>
             );
@@ -325,20 +325,20 @@ export default function MarketingPage() {
             { label: "Cost per Click",  value: null,                           rsValue: a.cpc,     sub: null,              green: false },
           ];
           return (
-            <div className="bg-white rounded-xl border border-[#E8E8E4] overflow-hidden">
+            <div className="bg-white rounded-xl border border-[#E6E3D9] overflow-hidden">
               {/* Panel header */}
-              <div className="px-5 py-4 border-b border-[#F0F0EC] bg-[#FAFAF8] flex items-center justify-between">
+              <div className="px-5 py-4 border-b border-[#F1EEE4] bg-[#F1EEE4] flex items-center justify-between">
                 <div>
-                  <p className="text-sm font-semibold text-[#111111]">{c.product}</p>
-                  <p className="text-[11px] text-[#9B9B98] mt-0.5">
+                  <p className="text-sm font-semibold text-[#181916]">{c.product}</p>
+                  <p className="text-[11px] text-[#777A75] mt-0.5">
                     {c.type} · Day {daysPast} of {c.totalDays} · {c.targeting.join(", ")}
                   </p>
                 </div>
                 <button
                   onClick={() => setExpandedCampaign(null)}
-                  className="w-7 h-7 rounded-lg bg-[#F0F0EC] flex items-center justify-center cursor-pointer hover:bg-[#E8E8E4] transition-colors"
+                  className="w-7 h-7 rounded-lg bg-[#F1EEE4] flex items-center justify-center cursor-pointer hover:bg-[#E6E3D9] transition-colors"
                 >
-                  <ChevronDown size={13} className="text-[#9B9B98]" />
+                  <ChevronDown size={13} className="text-[#777A75]" />
                 </button>
               </div>
 
@@ -346,19 +346,19 @@ export default function MarketingPage() {
                 {/* KPI grid */}
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                   {kpis.map(({ label, value, rsValue, sub, green }) => (
-                    <div key={label} className="bg-[#FAFAF8] rounded-xl p-3 border border-[#F0F0EC]">
-                      <p className="text-[10px] font-medium text-[#9B9B98] uppercase tracking-widest mb-1.5">{label}</p>
-                      <p className={`font-mono-num text-base font-semibold ${green ? "text-[#16A34A]" : "text-[#111111]"}`}>
+                    <div key={label} className="bg-[#F1EEE4] rounded-xl p-3 border border-[#F1EEE4]">
+                      <p className="text-[10px] font-medium text-[#777A75] uppercase tracking-widest mb-1.5">{label}</p>
+                      <p className={`font-mono-num text-base font-semibold ${green ? "text-[#778D3F]" : "text-[#181916]"}`}>
                         {rsValue !== null ? <Rs value={rsValue} /> : value}
                       </p>
-                      {sub && <p className="text-[10px] text-[#9B9B98] mt-0.5">{sub}</p>}
+                      {sub && <p className="text-[10px] text-[#777A75] mt-0.5">{sub}</p>}
                     </div>
                   ))}
                 </div>
 
                 {/* Daily impressions bar chart */}
                 <div>
-                  <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-3">Daily impressions</p>
+                  <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-3">Daily impressions</p>
                   <div className="flex items-end gap-1.5 h-16">
                     {a.daily.map((val, i) => {
                       const isPast = i < daysPast;
@@ -368,22 +368,22 @@ export default function MarketingPage() {
                         <div key={i} className="flex-1 flex flex-col items-center gap-1">
                           <div className="w-full rounded-sm relative flex items-end" style={{ height: "52px" }}>
                             {isFuture ? (
-                              <div className="w-full h-full rounded-sm border border-dashed border-[#E8E8E4]" />
+                              <div className="w-full h-full rounded-sm border border-dashed border-[#E6E3D9]" />
                             ) : (
                               <div
-                                className="w-full rounded-sm bg-[#111111] transition-all"
+                                className="w-full rounded-sm bg-[#181916] transition-all"
                                 style={{ height: `${height}%`, minHeight: "3px" }}
                               />
                             )}
                           </div>
-                          <p className="text-[9px] text-[#9B9B98]">D{i + 1}</p>
+                          <p className="text-[9px] text-[#777A75]">D{i + 1}</p>
                         </div>
                       );
                     })}
                   </div>
                   <div className="flex justify-between mt-1">
-                    <p className="text-[10px] text-[#9B9B98]">Campaign start</p>
-                    <p className="text-[10px] text-[#9B9B98]">Day {c.totalDays}</p>
+                    <p className="text-[10px] text-[#777A75]">Campaign start</p>
+                    <p className="text-[10px] text-[#777A75]">Day {c.totalDays}</p>
                   </div>
                 </div>
               </div>
@@ -395,8 +395,8 @@ export default function MarketingPage() {
       {/* Ad type picker */}
       <div className="mb-6">
         <div className="flex items-baseline gap-2 mb-3">
-          <p className="text-[11px] font-semibold text-[#111111] uppercase tracking-widest">Create a campaign</p>
-          <p className="text-[11px] text-[#9B9B98]">Choose your ad type to get started</p>
+          <p className="text-[11px] font-semibold text-[#181916] uppercase tracking-widest">Create a campaign</p>
+          <p className="text-[11px] text-[#777A75]">Choose your ad type to get started</p>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {(["splash", "fyp", "search", "video"] as AdType[]).map((key) => {
@@ -408,8 +408,8 @@ export default function MarketingPage() {
                 onClick={() => setSelectedType(active ? null : key)}
                 className={`text-left p-4 rounded-xl border transition-all cursor-pointer ${
                   active
-                    ? "border-[#111111] bg-white ring-1 ring-[#111111]"
-                    : "border-[#E8E8E4] bg-white hover:border-[#9B9B98]"
+                    ? "border-[#181916] bg-white ring-1 ring-[#181916]"
+                    : "border-[#E6E3D9] bg-white hover:border-[#777A75]"
                 }`}
               >
                 <div className="flex items-start justify-between gap-2 mb-4">
@@ -418,14 +418,14 @@ export default function MarketingPage() {
                   {key === "search" && <SearchMockup active={active} />}
                   {key === "video"  && <VideoMockup  active={active} />}
                   {active && (
-                    <div className="w-5 h-5 rounded-full bg-[#111111] flex items-center justify-center shrink-0">
+                    <div className="w-5 h-5 rounded-full bg-[#181916] flex items-center justify-center shrink-0">
                       <Check size={11} className="text-white" />
                     </div>
                   )}
                 </div>
-                <p className="text-sm font-semibold text-[#111111]">{conf.label}</p>
-                <p className="text-[11px] text-[#16A34A] font-medium mt-0.5 leading-snug">{conf.tagline}</p>
-                <p className="font-mono-num text-[11px] text-[#16A34A] font-semibold mt-2.5">
+                <p className="text-sm font-semibold text-[#181916]">{conf.label}</p>
+                <p className="text-[11px] text-[#778D3F] font-medium mt-0.5 leading-snug">{conf.tagline}</p>
+                <p className="font-mono-num text-[11px] text-[#778D3F] font-semibold mt-2.5">
                   From <Rs value={conf.baseRate} />
                 </p>
               </button>
@@ -442,14 +442,14 @@ export default function MarketingPage() {
           <div className="space-y-3">
 
             {/* Description */}
-            <div className="bg-[#FAFAF8] rounded-xl border border-[#E8E8E4] px-4 py-3">
-              <p className="text-xs text-[#6B6B68] leading-relaxed">{adConf.desc}</p>
+            <div className="bg-[#F1EEE4] rounded-xl border border-[#E6E3D9] px-4 py-3">
+              <p className="text-xs text-[#6A6D68] leading-relaxed">{adConf.desc}</p>
             </div>
 
             {/* Select material — Video Boost only */}
             {selectedType === "video" && (
-              <div className="bg-white rounded-xl border border-[#E8E8E4] p-5">
-                <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-3">Select material</p>
+              <div className="bg-white rounded-xl border border-[#E6E3D9] p-5">
+                <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-3">Select material</p>
                 <div className="grid grid-cols-3 gap-3">
                   {BOOST_MATERIALS.map((m) => {
                     const active = materialId === m.id;
@@ -458,10 +458,10 @@ export default function MarketingPage() {
                         key={m.id}
                         onClick={() => setMaterialId(m.id)}
                         className={`text-left rounded-lg border overflow-hidden transition-all cursor-pointer ${
-                          active ? "border-[#111111] ring-1 ring-[#111111]" : "border-[#E8E8E4] hover:border-[#9B9B98]"
+                          active ? "border-[#181916] ring-1 ring-[#181916]" : "border-[#E6E3D9] hover:border-[#777A75]"
                         }`}
                       >
-                        <div className="relative aspect-[3/4] bg-[#F0F0EC]">
+                        <div className="relative aspect-[3/4] bg-[#F1EEE4]">
                           {m.image && (
                             <Image src={m.image} alt={m.title} fill className="object-cover" sizes="120px" />
                           )}
@@ -476,12 +476,12 @@ export default function MarketingPage() {
                             {m.duration}
                           </span>
                           {active && (
-                            <span className="absolute top-1 left-1 w-4 h-4 rounded-full bg-[#111111] flex items-center justify-center">
+                            <span className="absolute top-1 left-1 w-4 h-4 rounded-full bg-[#181916] flex items-center justify-center">
                               <Check size={9} className="text-white" />
                             </span>
                           )}
                         </div>
-                        <p className="text-[10px] font-medium text-[#111111] px-2 py-1.5 leading-tight truncate">{m.title}</p>
+                        <p className="text-[10px] font-medium text-[#181916] px-2 py-1.5 leading-tight truncate">{m.title}</p>
                       </button>
                     );
                   })}
@@ -490,8 +490,8 @@ export default function MarketingPage() {
             )}
 
             {/* Product */}
-            <div className="bg-white rounded-xl border border-[#E8E8E4] p-5">
-              <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-3">
+            <div className="bg-white rounded-xl border border-[#E6E3D9] p-5">
+              <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-3">
                 {selectedType === "video" ? "Linked product" : "Product"}
               </p>
               <div className="space-y-2">
@@ -501,24 +501,24 @@ export default function MarketingPage() {
                     onClick={() => setProductId(p.id)}
                     className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg border text-left transition-all cursor-pointer ${
                       productId === p.id
-                        ? "border-[#111111] bg-[#FAFAF8]"
-                        : "border-[#E8E8E4] bg-white hover:border-[#9B9B98]"
+                        ? "border-[#181916] bg-[#F1EEE4]"
+                        : "border-[#E6E3D9] bg-white hover:border-[#777A75]"
                     }`}
                   >
                     <div className={`w-3.5 h-3.5 rounded border-2 flex items-center justify-center shrink-0 ${
-                      productId === p.id ? "border-[#111111] bg-[#111111]" : "border-[#C8C8C4]"
+                      productId === p.id ? "border-[#181916] bg-[#181916]" : "border-[#D6D2C4]"
                     }`}>
                       {productId === p.id && <Check size={9} className="text-white" />}
                     </div>
-                    <span className="text-xs font-medium text-[#111111]">{p.name}</span>
+                    <span className="text-xs font-medium text-[#181916]">{p.name}</span>
                   </button>
                 ))}
               </div>
             </div>
 
             {/* Duration */}
-            <div className="bg-white rounded-xl border border-[#E8E8E4] p-5">
-              <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-3">Duration</p>
+            <div className="bg-white rounded-xl border border-[#E6E3D9] p-5">
+              <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-3">Duration</p>
               <div className="flex gap-2">
                 {DURATION_OPTIONS.map(({ days, label }) => (
                   <button
@@ -526,8 +526,8 @@ export default function MarketingPage() {
                     onClick={() => setDurationDays(days)}
                     className={`flex-1 py-2 text-xs font-medium rounded-lg border transition-all cursor-pointer ${
                       durationDays === days
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#6B6B68] border-[#E8E8E4] hover:border-[#9B9B98]"
+                        ? "bg-[#181916] text-white border-[#181916]"
+                        : "bg-white text-[#6A6D68] border-[#E6E3D9] hover:border-[#777A75]"
                     }`}
                   >
                     {label}
@@ -537,8 +537,8 @@ export default function MarketingPage() {
             </div>
 
             {/* Audience size */}
-            <div className="bg-white rounded-xl border border-[#E8E8E4] p-5">
-              <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest mb-3">Audience size</p>
+            <div className="bg-white rounded-xl border border-[#E6E3D9] p-5">
+              <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest mb-3">Audience size</p>
               <div className="flex gap-2">
                 {REACH_OPTIONS.map(({ value, label }) => (
                   <button
@@ -546,8 +546,8 @@ export default function MarketingPage() {
                     onClick={() => setReachValue(value)}
                     className={`flex-1 py-2 text-xs font-medium rounded-lg border transition-all cursor-pointer ${
                       reachValue === value
-                        ? "bg-[#111111] text-white border-[#111111]"
-                        : "bg-white text-[#6B6B68] border-[#E8E8E4] hover:border-[#9B9B98]"
+                        ? "bg-[#181916] text-white border-[#181916]"
+                        : "bg-white text-[#6A6D68] border-[#E6E3D9] hover:border-[#777A75]"
                     }`}
                   >
                     {label}
@@ -557,12 +557,12 @@ export default function MarketingPage() {
             </div>
 
             {/* Targeting */}
-            <div className="bg-white rounded-xl border border-[#E8E8E4] overflow-hidden">
-              <div className="px-5 py-4 border-b border-[#F0F0EC]">
-                <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest">Targeting</p>
-                <p className="text-[11px] text-[#9B9B98] mt-0.5">Narrow your audience. Each filter adds a small premium.</p>
+            <div className="bg-white rounded-xl border border-[#E6E3D9] overflow-hidden">
+              <div className="px-5 py-4 border-b border-[#F1EEE4]">
+                <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest">Targeting</p>
+                <p className="text-[11px] text-[#777A75] mt-0.5">Narrow your audience. Each filter adds a small premium.</p>
               </div>
-              <div className="divide-y divide-[#F0F0EC]">
+              <div className="divide-y divide-[#F1EEE4]">
                 {(Object.keys(TARGETING_CONFIG) as TargetKey[]).map((key) => {
                   const conf     = TARGETING_CONFIG[key];
                   const selected = targeting[key] ?? [];
@@ -571,19 +571,19 @@ export default function MarketingPage() {
                     <div key={key}>
                       <button
                         onClick={() => toggleSection(key)}
-                        className="w-full flex items-center justify-between px-5 py-3 cursor-pointer hover:bg-[#FAFAF8] transition-colors"
+                        className="w-full flex items-center justify-between px-5 py-3 cursor-pointer hover:bg-[#F1EEE4] transition-colors"
                       >
                         <div className="flex items-center gap-2">
-                          <span className="text-xs font-medium text-[#111111]">{conf.label}</span>
+                          <span className="text-xs font-medium text-[#181916]">{conf.label}</span>
                           {selected.length > 0 && (
-                            <span className="text-[10px] font-semibold text-[#16A34A] bg-[#F0FDF4] px-1.5 py-0.5 rounded-md">
+                            <span className="text-[10px] font-semibold text-[#778D3F] bg-[#EEF2E1] px-1.5 py-0.5 rounded-md">
                               {selected.length}
                             </span>
                           )}
                         </div>
                         <ChevronDown
                           size={14}
-                          className={`text-[#9B9B98] transition-transform duration-150 ${isOpen ? "rotate-180" : ""}`}
+                          className={`text-[#777A75] transition-transform duration-150 ${isOpen ? "rotate-180" : ""}`}
                         />
                       </button>
                       {isOpen && (
@@ -596,8 +596,8 @@ export default function MarketingPage() {
                                 onClick={() => toggleTarget(key, option)}
                                 className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-all cursor-pointer ${
                                   on
-                                    ? "bg-[#111111] text-white border-[#111111]"
-                                    : "bg-white text-[#6B6B68] border-[#E8E8E4] hover:border-[#9B9B98]"
+                                    ? "bg-[#181916] text-white border-[#181916]"
+                                    : "bg-white text-[#6A6D68] border-[#E6E3D9] hover:border-[#777A75]"
                                 }`}
                               >
                                 {option}
@@ -615,56 +615,56 @@ export default function MarketingPage() {
 
           {/* Right: cost calculator */}
           <div className="lg:sticky lg:top-6">
-            <div className="bg-white rounded-xl border border-[#E8E8E4] overflow-hidden">
-              <div className="px-5 py-4 bg-[#FAFAF8] border-b border-[#F0F0EC]">
-                <p className="text-[11px] font-medium text-[#9B9B98] uppercase tracking-widest">Cost estimate</p>
+            <div className="bg-white rounded-xl border border-[#E6E3D9] overflow-hidden">
+              <div className="px-5 py-4 bg-[#F1EEE4] border-b border-[#F1EEE4]">
+                <p className="text-[11px] font-medium text-[#777A75] uppercase tracking-widest">Cost estimate</p>
               </div>
               <div className="p-5">
                 {/* Campaign summary */}
-                <div className="space-y-2 pb-4 border-b border-[#F0F0EC]">
+                <div className="space-y-2 pb-4 border-b border-[#F1EEE4]">
                   <div className="flex justify-between">
-                    <span className="text-xs text-[#9B9B98]">Type</span>
-                    <span className="text-xs font-medium text-[#111111]">{adConf.label}</span>
+                    <span className="text-xs text-[#777A75]">Type</span>
+                    <span className="text-xs font-medium text-[#181916]">{adConf.label}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-xs text-[#9B9B98]">Duration</span>
-                    <span className="text-xs font-medium text-[#111111]">{durationDays} days</span>
+                    <span className="text-xs text-[#777A75]">Duration</span>
+                    <span className="text-xs font-medium text-[#181916]">{durationDays} days</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-xs text-[#9B9B98]">Audience</span>
-                    <span className="text-xs font-medium text-[#111111]">{reachValue.toLocaleString()} people</span>
+                    <span className="text-xs text-[#777A75]">Audience</span>
+                    <span className="text-xs font-medium text-[#181916]">{reachValue.toLocaleString()} people</span>
                   </div>
                 </div>
 
                 {/* Price breakdown */}
-                <div className="space-y-2 pt-4 pb-4 border-b border-[#F0F0EC]">
+                <div className="space-y-2 pt-4 pb-4 border-b border-[#F1EEE4]">
                   <div className="flex justify-between">
-                    <span className="text-xs text-[#9B9B98]">Base</span>
-                    <span className="font-mono-num text-xs text-[#6B6B68]"><Rs value={baseCost} /></span>
+                    <span className="text-xs text-[#777A75]">Base</span>
+                    <span className="font-mono-num text-xs text-[#6A6D68]"><Rs value={baseCost} /></span>
                   </div>
                   {targetingBreakdown.map((t) => (
                     <div key={t.label} className="flex justify-between">
-                      <span className="text-xs text-[#9B9B98]">{t.label} ×{t.count}</span>
-                      <span className="font-mono-num text-xs text-[#16A34A]">
+                      <span className="text-xs text-[#777A75]">{t.label} ×{t.count}</span>
+                      <span className="font-mono-num text-xs text-[#778D3F]">
                         + <Rs value={Math.round(baseCost * t.mult)} />
                       </span>
                     </div>
                   ))}
                   {targetingBreakdown.length === 0 && (
-                    <p className="text-[10px] text-[#C8C8C4]">No targeting selected</p>
+                    <p className="text-[10px] text-[#D6D2C4]">No targeting selected</p>
                   )}
                 </div>
 
                 {/* Total */}
                 <div className="pt-4 mb-4">
                   <div className="flex justify-between items-baseline">
-                    <span className="text-sm font-semibold text-[#111111]">Total</span>
-                    <span className="font-mono-num text-2xl font-semibold text-[#111111]">
+                    <span className="text-sm font-semibold text-[#181916]">Total</span>
+                    <span className="font-mono-num text-2xl font-semibold text-[#181916]">
                       <Rs value={totalCost} />
                     </span>
                   </div>
                   {targetingCost > 0 && (
-                    <p className="text-[10px] text-[#9B9B98] mt-0.5 text-right">
+                    <p className="text-[10px] text-[#777A75] mt-0.5 text-right">
                       incl. <Rs value={targetingCost} /> targeting
                     </p>
                   )}
@@ -672,7 +672,7 @@ export default function MarketingPage() {
 
                 <button
                   onClick={handleLaunch}
-                  className="w-full flex items-center justify-center gap-2 bg-[#111111] text-white text-sm font-semibold py-3 rounded-xl cursor-pointer hover:bg-[#333333] transition-colors"
+                  className="w-full flex items-center justify-center gap-2 bg-[#181916] text-white text-sm font-semibold py-3 rounded-xl cursor-pointer hover:bg-[#333333] transition-colors"
                 >
                   Launch Campaign <ArrowRight size={14} />
                 </button>
