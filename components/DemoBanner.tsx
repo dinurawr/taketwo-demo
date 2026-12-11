@@ -22,7 +22,7 @@ export function DemoBanner() {
           </Link>
           <span className="text-[#D6D2C4]">|</span>
           <Link href="/vendor" className={`px-3 py-1 rounded-full text-[11px] font-semibold transition-all ${isVendor ? "text-[#181916]" : "text-[#777A75] hover:text-[#181916]"}`}>
-            📦 Vendor
+            📦 Brand
           </Link>
         </div>
       )}
@@ -32,7 +32,7 @@ export function DemoBanner() {
           🛍️ Customer
         </Link>
         <Link href="/vendor" className={`px-3 py-1.5 rounded-full text-[11px] font-semibold transition-all ${isVendor ? "bg-white text-[#778D3F]" : "text-white/70 hover:text-white"}`}>
-          📦 Vendor
+          📦 Brand
         </Link>
       </div>
     </>
