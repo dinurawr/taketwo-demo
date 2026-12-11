@@ -44,7 +44,7 @@ export default function RolePicker() {
           </span>
         </Link>
 
-        {/* Vendor card */}
+        {/* Brand card */}
         <Link
           href="/vendor"
           className="flex-1 group bg-white rounded-3xl p-8 shadow-sm border-2 border-[#E6E3D9] hover:border-[#778D3F] hover:shadow-lg transition-all duration-200 flex flex-col items-center gap-4 text-center"
@@ -54,7 +54,7 @@ export default function RolePicker() {
           </div>
           <div>
             <p className="text-[10px] text-[#778D3F] uppercase tracking-widest mb-1 font-semibold">View as</p>
-            <h2 className="text-xl font-bold text-[#181916]">Vendor</h2>
+            <h2 className="text-xl font-bold text-[#181916]">Brand</h2>
           </div>
           <span className="mt-2 text-sm font-semibold text-[#778D3F] group-hover:underline">
             Enter dashboard →
